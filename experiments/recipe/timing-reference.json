@@ -1,0 +1,15 @@
+{
+  "role": "original_successful_worker_time_reference",
+  "original_input_seconds": 872.8088327079895,
+  "original_model_worker_seconds": 49981.65253849793,
+  "reference_seconds": 50854.46137120592,
+  "allowance_factor": 1.25,
+  "estimated_scope_seconds": 63568.0767140074,
+  "platform_reference": "macOS-26.6.1-arm64-64bit",
+  "threads": 2,
+  "statistics_threads": 1,
+  "original_successful_model_workers": 236,
+  "original_early_input_actions": 8,
+  "different_machine_timing_not_measured": true,
+  "original_cost_sha256": "b34ef65ff6cd84f1ba85a2aac0f9e6e32f1a16eb69defcd370e25984e91a139c"
+}

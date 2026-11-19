@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "scope": "full",
+  "compared_through_stage": 245,
+  "numerical_tolerance": 0,
+  "payloads_compared": 10808,
+  "independent_confirmation": false,
+  "new_accuracy_evidence": false,
+  "role": "Summary of the completed original same-machine replay; not a new run",
+  "measured_replay_hours": 14.451,
+  "original_report_sha256": "769dca0f38230ec08986f416814e2f1ccc5ad47afb4886e699c3c6c739a7229f",
+  "original_payload_inventory_sha256": "2d1117cbe13ffb35f0cc511a0ecd7cc25acdf3e85ed3627a11bc31d597bc9690",
+  "original_payload_inventory_bytes": 8176903,
+  "full_per_file_replay_logs_included": false,
+  "raw_predictions_and_checkpoints_included": false
+}

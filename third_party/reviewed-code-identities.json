@@ -1,0 +1,107 @@
+{
+  "status": "reviewed_definitions_preserved_with_two_notice_additions",
+  "files": [
+    {
+      "path": "src/runoff_response/conditional.py",
+      "bytes": 6582,
+      "sha256": "39d25320a2a9200049d4432f20fff14b3d1377b022ed300a93dd08f2c80fa016",
+      "reviewed_bytes": 6582,
+      "reviewed_sha256": "39d25320a2a9200049d4432f20fff14b3d1377b022ed300a93dd08f2c80fa016"
+    },
+    {
+      "path": "src/runoff_response/scaled_components.py",
+      "bytes": 8397,
+      "sha256": "463d0adae39567fb697136e422ba707ba29175708a0c3fa05eda0686164cc4e9",
+      "reviewed_bytes": 8397,
+      "reviewed_sha256": "463d0adae39567fb697136e422ba707ba29175708a0c3fa05eda0686164cc4e9"
+    },
+    {
+      "path": "src/runoff_response/output_aligned_components.py",
+      "bytes": 5618,
+      "sha256": "af7ebb2af01f7f786b2d6f8aaa4363939c0299ea97ae71d60a33369a84142e62",
+      "reviewed_bytes": 5618,
+      "reviewed_sha256": "af7ebb2af01f7f786b2d6f8aaa4363939c0299ea97ae71d60a33369a84142e62"
+    },
+    {
+      "path": "src/runoff_response/dense.py",
+      "bytes": 5357,
+      "sha256": "2efc2db1e03d9299206f6e9fcb243b1dbdf5b4d649654a5345b3265b9ac942f6",
+      "reviewed_bytes": 5006,
+      "reviewed_sha256": "f3847b5a2753f00316f963f77df66b357547a51a747078837e80df089bdabfad",
+      "transformation": "Add SPDX and reference-attribution comments for the TiDE adaptation. Parsed Python definitions are identical to the reviewed source.",
+      "python_ast_identical": true
+    },
+    {
+      "path": "src/runoff_response/entity_sharing.py",
+      "bytes": 7336,
+      "sha256": "f4ef499ef832ba8153ceb94cc58dc51801032d51f11bb85927848c19b4f0fa1a",
+      "reviewed_bytes": 7336,
+      "reviewed_sha256": "f4ef499ef832ba8153ceb94cc58dc51801032d51f11bb85927848c19b4f0fa1a"
+    },
+    {
+      "path": "src/runoff_response/distribution.py",
+      "bytes": 9093,
+      "sha256": "555432ad1b3371deaea07486e8e96b32f49c7ba17d055dbbda8ff666f4230b8a",
+      "reviewed_bytes": 9093,
+      "reviewed_sha256": "555432ad1b3371deaea07486e8e96b32f49c7ba17d055dbbda8ff666f4230b8a"
+    },
+    {
+      "path": "src/runoff_response/mean_distribution.py",
+      "bytes": 6972,
+      "sha256": "87435879f237cae8792878d4dca6416128239f7850a92385cae7f78c862e7ac2",
+      "reviewed_bytes": 6972,
+      "reviewed_sha256": "87435879f237cae8792878d4dca6416128239f7850a92385cae7f78c862e7ac2"
+    },
+    {
+      "path": "src/runoff_response/initialization.py",
+      "bytes": 2147,
+      "sha256": "ccfb999adb77e172d7c0625b7e0532e4891c3bb870c32d2782d1d185d3012c17",
+      "reviewed_bytes": 2147,
+      "reviewed_sha256": "ccfb999adb77e172d7c0625b7e0532e4891c3bb870c32d2782d1d185d3012c17"
+    },
+    {
+      "path": "src/runoff_response/models.py",
+      "bytes": 6281,
+      "sha256": "b2e42fe7b2e8ab41083c11248cb42365c16db2ab44798ad1445db3f65ebdc644",
+      "reviewed_bytes": 6281,
+      "reviewed_sha256": "b2e42fe7b2e8ab41083c11248cb42365c16db2ab44798ad1445db3f65ebdc644"
+    },
+    {
+      "path": "src/runoff_response/tide_endpoint.py",
+      "bytes": 7273,
+      "sha256": "1cdd535ce92c85c3334dff0bf1346ad14597169e673f3418f7bcece291c51478",
+      "reviewed_bytes": 6921,
+      "reviewed_sha256": "1c586886fa0a1912d0f1bd02b683168c025cda42366e55f2850a7f023e750ca6",
+      "transformation": "Add SPDX and reference-attribution comments for the TiDE adaptation. Parsed Python definitions are identical to the reviewed source.",
+      "python_ast_identical": true
+    },
+    {
+      "path": "src/runoff_response/forecast_lstm_endpoint.py",
+      "bytes": 5105,
+      "sha256": "7c118445a9514cc24ffbc78938adf50072645b9f44636afd42a9a8e455a25d9b",
+      "reviewed_bytes": 5105,
+      "reviewed_sha256": "7c118445a9514cc24ffbc78938adf50072645b9f44636afd42a9a8e455a25d9b"
+    }
+  ],
+  "scope": "Eleven inspected project files: nine retain reviewed bytes; two add attribution comments only. The path fields locate current repository files. Prior review identities are retained separately.",
+  "film_reference_comparison": [
+    {
+      "reference_url": "https://github.com/ethanjperez/film/blob/fe43ddf8a22b339dcca2efa07091ce9d498955cf/vr/models/filmed_net.py",
+      "reference_sha256": "943bfed724c377763d467327d54416f57ffdcb8fb34827cd9cd5f51f74846bc9",
+      "project_path": "src/runoff_response/entity_sharing.py",
+      "project_sha256": "f4ef499ef832ba8153ceb94cc58dc51801032d51f11bb85927848c19b4f0fa1a",
+      "longest_identical_token_sequence": 6,
+      "identical_nontrivial_functions_or_classes": 0,
+      "scope": "Supporting source comparison; task interfaces and design are assessed in source-assessment.md."
+    },
+    {
+      "reference_url": "https://github.com/ethanjperez/film/blob/fe43ddf8a22b339dcca2efa07091ce9d498955cf/vr/models/film_gen.py",
+      "reference_sha256": "d88a1d5e3b2bd3bc05e8c4054ccc809aa175e3297d18546e09e6355b2f9befc1",
+      "project_path": "src/runoff_response/entity_sharing.py",
+      "project_sha256": "f4ef499ef832ba8153ceb94cc58dc51801032d51f11bb85927848c19b4f0fa1a",
+      "longest_identical_token_sequence": 6,
+      "identical_nontrivial_functions_or_classes": 0,
+      "scope": "Supporting source comparison; task interfaces and design are assessed in source-assessment.md."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "status": "verified",
+  "created_utc": "2026-11-18T06:54:48.519306+00:00",
+  "saved_endpoint_analysis": true,
+  "new_training": false,
+  "risk_rows": [
+    {
+      "phase": "selection",
+      "group": "C_full",
+      "epoch": 1,
+      "loss_elements": 0.7640493650383201,
+      "point_risk": 0.7570585208005998,
+      "full_risk": 0.7570585208005998,
+      "initial_full_risk": 0.7614344474069967,
+      "anchor_penalty": 0.0069908442377202935,
+      "cross_term": -0.011097883445149384,
+      "output_change_square": 0.006721956838752346,
+      "member_change_disagreement": 0.00026888739896794824,
+      "disagreement_share_pct": 3.8462793594673497
+    },
+    {
+      "phase": "selection",
+      "group": "C_rho0_matched",
+      "epoch": 1,
+      "loss_elements": 0.762990852226944,
+      "point_risk": 0.762990852226944,
+      "full_risk": 0.762990852226944,
+      "initial_full_risk": 0.7614344474069967,
+      "anchor_penalty": 0.020755970556727243,
+      "cross_term": -0.01801793628585609,
+      "output_change_square": 0.01957434110580321,
+      "member_change_disagreement": 0.0011816294509240355,
+      "disagreement_share_pct": 5.692961683938486
+    },
+    {
+      "phase": "refit_train",
+      "group": "C_full",
+      "epoch": 1,
+      "loss_elements": 0.6671965042363024,
+      "point_risk": 0.6544134123797796,
+      "full_risk": 0.6544134123797796,
+      "initial_full_risk": 0.7124347155745955,
+      "anchor_penalty": 0.012783091856522728,
+      "cross_term": -0.07053718540894825,
+      "output_change_square": 0.01251588221413252,
+      "member_change_disagreement": 0.000267209642390208,
+      "disagreement_share_pct": 2.0903365585522335
+    },
+    {
+      "phase": "refit_train",
+      "group": "C_rho0_matched",
+      "epoch": 1,
+      "loss_elements": 0.6340693113777671,
+      "point_risk": 0.6340693113777671,
+      "full_risk": 0.6340693113777671,
+      "initial_full_risk": 0.7124347155745955,
+      "anchor_penalty": 0.03473682781158744,
+      "cross_term": -0.11222346098429538,
+      "output_change_square": 0.03385805678746715,
+      "member_change_disagreement": 0.0008787710241202941,
+      "disagreement_share_pct": 2.529796413439789
+    }
+  ],
+  "unpenalized_validation_selected_epoch": 0,
+  "rho_history": "Fixed at one after earlier 44-basin tradeoff development; not selected on current later data",
+  "prior_rho0_vs_rho1": {
+    "nmse_improvement_pct": [
+      0.511228,
+      0.046577
+    ],
+    "mse_worsening_pct": [
+      0.092057,
+      0.058348
+    ],
+    "mae_worsening_pct": [
+      1.650321,
+      2.766014
+    ]
+  },
+  "sources": [
+    {
+      "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/selection/report.json",
+      "bytes": 411087,
+      "sha256": "4afc8d52ebca61fa6d5003e65ff0818c1d88ffa97b1527d030104c62440fae90"
+    },
+    {
+      "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/conditions/C_rho0/report.json",
+      "bytes": 377262,
+      "sha256": "749f905238297a1f0f50b0db0504bed7c20115b88b73ba9246ac8d290727a318"
+    },
+    {
+      "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/refits/C_full/report.json",
+      "bytes": 295047,
+      "sha256": "313c3cf4fcb4d07fd93516d30f06d2563dcf2db3bf2562dc704d59fd045bf3b7"
+    },
+    {
+      "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/refits/C_rho0_matched/report.json",
+      "bytes": 295202,
+      "sha256": "1113a31b1e146d11731fd6fd65782de49107d357f18579fc607c6dc31c34af60"
+    },
+    {
+      "path": "fixed-background-continuation-2026-11-12/docs/complexity-later-scientific-report-v1.md",
+      "bytes": 18857,
+      "sha256": "65df5c54678501712bb414b5141e0bb934479c30d5b8387d5a3240def463ed29"
+    },
+    {
+      "path": "background-risk-confirmation-2026-11-12/docs/confirmation-protocol-frozen-v1.md",
+      "bytes": 19391,
+      "sha256": "8339ffe4fc3812953d9af68dad9ff19d50c8c9270cbeb6e4bcdcba358ef14d08"
+    }
+  ]
+}

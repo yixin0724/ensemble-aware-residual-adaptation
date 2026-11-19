@@ -1,0 +1,1413 @@
+{
+  "format": "paper_local_sources_v1",
+  "sites": [
+    "01440400",
+    "01532000",
+    "01547700",
+    "01550000",
+    "01552000",
+    "01596500",
+    "01632000",
+    "01632900",
+    "01639500",
+    "01644000",
+    "01664000",
+    "02027000",
+    "02027500",
+    "02028500",
+    "02070000",
+    "02074500",
+    "02111180",
+    "02111500",
+    "02112120",
+    "02112360",
+    "02118500",
+    "02128000",
+    "02140991",
+    "02143000",
+    "02149000",
+    "02152100",
+    "02177000",
+    "02215100",
+    "02216180",
+    "02324400",
+    "02342933",
+    "02349900",
+    "02350900",
+    "02361000",
+    "02363000",
+    "02369800",
+    "02371500",
+    "02374500",
+    "02408540",
+    "02422500",
+    "02427250",
+    "02464000",
+    "02464360",
+    "02479155",
+    "06803510",
+    "06876700",
+    "06892000",
+    "06910800",
+    "12035000",
+    "12056500",
+    "12092000",
+    "12095000",
+    "12115000",
+    "12141300",
+    "12186000",
+    "12414500",
+    "12488500",
+    "13337000",
+    "13340600",
+    "14137000"
+  ],
+  "entries": [
+    {
+      "site": "01440400",
+      "topography": {
+        "gauge_id": "01440400",
+        "gauge_lat": "41.08481",
+        "gauge_lon": "-75.21462",
+        "elev_mean": "334.06",
+        "slope_mean": "26.46515",
+        "area_gages2": "175.21",
+        "area_geospa_fabric": "178.98"
+      },
+      "flow": {
+        "path": "camels/01440400_streamflow_qc.txt",
+        "bytes": 397128,
+        "sha256": "143b67e994c42a2eb4dc07f808e67e3c685c9a2339115062729880234d4bd241"
+      },
+      "forcing": {
+        "path": "camels/01440400_lump_cida_forcing_leap.txt",
+        "bytes": 754414,
+        "sha256": "637a50e7111323d41262beb800cf104038b38a68806761c4aed418965336197e"
+      }
+    },
+    {
+      "site": "01532000",
+      "topography": {
+        "gauge_id": "01532000",
+        "gauge_lat": "41.70702",
+        "gauge_lon": "-76.48467",
+        "elev_mean": "507.14",
+        "slope_mean": "40.91626",
+        "area_gages2": "553.94",
+        "area_geospa_fabric": "556.68"
+      },
+      "flow": {
+        "path": "camels/01532000_streamflow_qc.txt",
+        "bytes": 399418,
+        "sha256": "8e3be0e8f06b603fb4701bb157856b0f3a6ff16bacb639d05b217c878e783a9b"
+      },
+      "forcing": {
+        "path": "camels/01532000_lump_cida_forcing_leap.txt",
+        "bytes": 754027,
+        "sha256": "98d09e7c60dfb2cb0752d7236867bbf5ed355e6132b5375f94a641aa8708c300"
+      }
+    },
+    {
+      "site": "01547700",
+      "topography": {
+        "gauge_id": "01547700",
+        "gauge_lat": "41.05951",
+        "gauge_lon": "-77.60583",
+        "elev_mean": "353.57",
+        "slope_mean": "43.0263",
+        "area_gages2": "113.54",
+        "area_geospa_fabric": "115.19"
+      },
+      "flow": {
+        "path": "camels/01547700_streamflow_qc.txt",
+        "bytes": 396596,
+        "sha256": "91f9ac3f114d679f0250b9be2794aed31a83030779462f9ef5b19c87661f8b96"
+      },
+      "forcing": {
+        "path": "camels/01547700_lump_cida_forcing_leap.txt",
+        "bytes": 753958,
+        "sha256": "050eb5a68f27a3468276d19d37f0f4dc2ecd875e96b97693832781a19b614907"
+      }
+    },
+    {
+      "site": "01550000",
+      "topography": {
+        "gauge_id": "01550000",
+        "gauge_lat": "41.41841",
+        "gauge_lon": "-77.03275",
+        "elev_mean": "455.41",
+        "slope_mean": "46.28526",
+        "area_gages2": "452.68",
+        "area_geospa_fabric": "456.32"
+      },
+      "flow": {
+        "path": "camels/01550000_streamflow_qc.txt",
+        "bytes": 398666,
+        "sha256": "155a9a5210b69eab19db614a2be8320c819f5213e231267595f5c2adc4e5c9e5"
+      },
+      "forcing": {
+        "path": "camels/01550000_lump_cida_forcing_leap.txt",
+        "bytes": 754075,
+        "sha256": "09346248bd0f2561fbce2e63d793ad621e88299c4348fb826eaceb44959e5d59"
+      }
+    },
+    {
+      "site": "01552000",
+      "topography": {
+        "gauge_id": "01552000",
+        "gauge_lat": "41.32508",
+        "gauge_lon": "-76.91246",
+        "elev_mean": "461.43",
+        "slope_mean": "37.27533",
+        "area_gages2": "1129.49",
+        "area_geospa_fabric": "1129.55"
+      },
+      "flow": {
+        "path": "camels/01552000_streamflow_qc.txt",
+        "bytes": 398772,
+        "sha256": "d9f7c8cf4445e96b4f0592d0d283468787b93ccc4e57ebccc2886e2619a449d0"
+      },
+      "forcing": {
+        "path": "camels/01552000_lump_cida_forcing_leap.txt",
+        "bytes": 754154,
+        "sha256": "838ec9cf64edfd952d8203f8f2fe8f89ef37798adc5f9a92bf51dd7b9a1ed5d5"
+      }
+    },
+    {
+      "site": "01596500",
+      "topography": {
+        "gauge_id": "01596500",
+        "gauge_lat": "39.57006",
+        "gauge_lon": "-79.10194",
+        "elev_mean": "663.42",
+        "slope_mean": "53.96684",
+        "area_gages2": "124.65",
+        "area_geospa_fabric": "127.51"
+      },
+      "flow": {
+        "path": "camels/01596500_streamflow_qc.txt",
+        "bytes": 399018,
+        "sha256": "694d87a5ae30e839d0ac95f75a6fe777aa023454c9e8f7c0dfe91a2ba7e2f4f1"
+      },
+      "forcing": {
+        "path": "camels/01596500_lump_cida_forcing_leap.txt",
+        "bytes": 754470,
+        "sha256": "9b27d4ca995efde2bdcdd64c0d9fbde97614afb73788a1c04ce9880ecb14b9e2"
+      }
+    },
+    {
+      "site": "01632000",
+      "topography": {
+        "gauge_id": "01632000",
+        "gauge_lat": "38.63706",
+        "gauge_lon": "-78.8528",
+        "elev_mean": "543.76",
+        "slope_mean": "51.70815",
+        "area_gages2": "543.36",
+        "area_geospa_fabric": "547.28"
+      },
+      "flow": {
+        "path": "camels/01632000_streamflow_qc.txt",
+        "bytes": 397986,
+        "sha256": "2e796af8f6e16581d80df06666e04433209aed887b5eccecc3b1a63c1538dcc6"
+      },
+      "forcing": {
+        "path": "camels/01632000_lump_cida_forcing_leap.txt",
+        "bytes": 754492,
+        "sha256": "dea85d3fdf01a57df5bdbb1dc90d100516b44c2597d79320d050a5fadbbb1a87"
+      }
+    },
+    {
+      "site": "01632900",
+      "topography": {
+        "gauge_id": "01632900",
+        "gauge_lat": "38.69345",
+        "gauge_lon": "-78.64279",
+        "elev_mean": "417.29",
+        "slope_mean": "48.62437",
+        "area_gages2": "245.05",
+        "area_geospa_fabric": "249.2"
+      },
+      "flow": {
+        "path": "camels/01632900_streamflow_qc.txt",
+        "bytes": 397420,
+        "sha256": "17f809d418aa6cb4c15b6ef32af7d7bfb19f108b530a123bc3601e5f14f47063"
+      },
+      "forcing": {
+        "path": "camels/01632900_lump_cida_forcing_leap.txt",
+        "bytes": 754883,
+        "sha256": "27f6694f2b23ecb7fe76ac9fed29f003da65fc44a6141ce0bb291f8a6ce38b21"
+      }
+    },
+    {
+      "site": "01639500",
+      "topography": {
+        "gauge_id": "01639500",
+        "gauge_lat": "39.61236",
+        "gauge_lon": "-77.23744",
+        "elev_mean": "198.1",
+        "slope_mean": "11.61235",
+        "area_gages2": "267.18",
+        "area_geospa_fabric": "267.17"
+      },
+      "flow": {
+        "path": "camels/01639500_streamflow_qc.txt",
+        "bytes": 397556,
+        "sha256": "2d96576ac24c3dec79bc10a520b19c8012bf861bb2ab1284866c549b5616c156"
+      },
+      "forcing": {
+        "path": "camels/01639500_lump_cida_forcing_leap.txt",
+        "bytes": 755044,
+        "sha256": "3544fda098854652b456369e359abc4be6ec6c74be95955a0182b222a44197d0"
+      }
+    },
+    {
+      "site": "01644000",
+      "topography": {
+        "gauge_id": "01644000",
+        "gauge_lat": "39.01955",
+        "gauge_lon": "-77.57749",
+        "elev_mean": "187.25",
+        "slope_mean": "23.95326",
+        "area_gages2": "859.17",
+        "area_geospa_fabric": "859.58"
+      },
+      "flow": {
+        "path": "camels/01644000_streamflow_qc.txt",
+        "bytes": 397842,
+        "sha256": "2ee1e28a56ad752f9fe5e904e5ff9bedefb588af96013c3496e4320be2d1be9b"
+      },
+      "forcing": {
+        "path": "camels/01644000_lump_cida_forcing_leap.txt",
+        "bytes": 755237,
+        "sha256": "2ea2cbc26a5551249b6346a6854d0d16056e9dd63cc3fcc29eef44fc5ada2697"
+      }
+    },
+    {
+      "site": "01664000",
+      "topography": {
+        "gauge_id": "01664000",
+        "gauge_lat": "38.53068",
+        "gauge_lon": "-77.8136",
+        "elev_mean": "216.1",
+        "slope_mean": "30.32647",
+        "area_gages2": "1605.1",
+        "area_geospa_fabric": "1604.64"
+      },
+      "flow": {
+        "path": "camels/01664000_streamflow_qc.txt",
+        "bytes": 396982,
+        "sha256": "e40757eb478901bbe0babc7a0d973902cab9b3c53b57a7b71943fea45fb4509b"
+      },
+      "forcing": {
+        "path": "camels/01664000_lump_cida_forcing_leap.txt",
+        "bytes": 755336,
+        "sha256": "985783f6daecee820e4d8ff722ce50be33fe24a5999f86dfd3054100225b1fc5"
+      }
+    },
+    {
+      "site": "02027000",
+      "topography": {
+        "gauge_id": "02027000",
+        "gauge_lat": "37.71542",
+        "gauge_lon": "-78.98169",
+        "elev_mean": "387.44",
+        "slope_mean": "57.5512",
+        "area_gages2": "240.77",
+        "area_geospa_fabric": "241.31"
+      },
+      "flow": {
+        "path": "camels/02027000_streamflow_qc.txt",
+        "bytes": 398384,
+        "sha256": "0cb5c7727599fe0256304c9ead6e3cb57670d44623e4ec32ca1f8d8dc09568a4"
+      },
+      "forcing": {
+        "path": "camels/02027000_lump_cida_forcing_leap.txt",
+        "bytes": 755423,
+        "sha256": "912742c84ebc2c46805ddc4cd2c89380875f7a5659819768b9e50ac8d6ccd7b2"
+      }
+    },
+    {
+      "site": "02027500",
+      "topography": {
+        "gauge_id": "02027500",
+        "gauge_lat": "37.70236",
+        "gauge_lon": "-79.02752",
+        "elev_mean": "350.53",
+        "slope_mean": "52.51564",
+        "area_gages2": "123.34",
+        "area_geospa_fabric": "127.87"
+      },
+      "flow": {
+        "path": "camels/02027500_streamflow_qc.txt",
+        "bytes": 397678,
+        "sha256": "681798c02c0528c88dafd9f81af76f1429039fd54469cf2645fc43dcab4d2941"
+      },
+      "forcing": {
+        "path": "camels/02027500_lump_cida_forcing_leap.txt",
+        "bytes": 755341,
+        "sha256": "48b143a6a7d56cede4f0074cd33ac875d23da633d7950850f93e33aaf678aa66"
+      }
+    },
+    {
+      "site": "02028500",
+      "topography": {
+        "gauge_id": "02028500",
+        "gauge_lat": "37.86959",
+        "gauge_lon": "-78.82335",
+        "elev_mean": "377.48",
+        "slope_mean": "66.86826",
+        "area_gages2": "245.45",
+        "area_geospa_fabric": "246.19"
+      },
+      "flow": {
+        "path": "camels/02028500_streamflow_qc.txt",
+        "bytes": 397272,
+        "sha256": "b879be199d5418aed4d157561029d1530e5fa65af03f3028ec6f6842ae0ad44f"
+      },
+      "forcing": {
+        "path": "camels/02028500_lump_cida_forcing_leap.txt",
+        "bytes": 755567,
+        "sha256": "9b68d08df8ac0a70cf688fa608cfdc9b7d9cdef599d156df33b9d450066aab96"
+      }
+    },
+    {
+      "site": "02070000",
+      "topography": {
+        "gauge_id": "02070000",
+        "gauge_lat": "36.56819",
+        "gauge_lon": "-79.98726",
+        "elev_mean": "308.66",
+        "slope_mean": "12.22606",
+        "area_gages2": "270.61",
+        "area_geospa_fabric": "279.27"
+      },
+      "flow": {
+        "path": "camels/02070000_streamflow_qc.txt",
+        "bytes": 397014,
+        "sha256": "37aff6055c4ed617e7dd75b4c97fd59152330e176bc4c5c5d4f302a52c01ebb0"
+      },
+      "forcing": {
+        "path": "camels/02070000_lump_cida_forcing_leap.txt",
+        "bytes": 756062,
+        "sha256": "3b37be380d22bb94358c5fea9b6dcadc65cc92f2d03820ee83e0cc275f9a7c20"
+      }
+    },
+    {
+      "site": "02074500",
+      "topography": {
+        "gauge_id": "02074500",
+        "gauge_lat": "36.61958",
+        "gauge_lon": "-79.50419",
+        "elev_mean": "223.3",
+        "slope_mean": "10.70863",
+        "area_gages2": "288.53",
+        "area_geospa_fabric": "288.79"
+      },
+      "flow": {
+        "path": "camels/02074500_streamflow_qc.txt",
+        "bytes": 397282,
+        "sha256": "61fe0963dbb31a6be667420c1e5b38d7f043f62d9b5154ed4095e370d558ef0a"
+      },
+      "forcing": {
+        "path": "camels/02074500_lump_cida_forcing_leap.txt",
+        "bytes": 756177,
+        "sha256": "43d56046afe35d9d416a34f9ef497b8ec895a3f082d156941b98a91db8243566"
+      }
+    },
+    {
+      "site": "02111180",
+      "topography": {
+        "gauge_id": "02111180",
+        "gauge_lat": "36.07139",
+        "gauge_lon": "-81.40306",
+        "elev_mean": "551.06",
+        "slope_mean": "56.42993",
+        "area_gages2": "131.47",
+        "area_geospa_fabric": "130.87"
+      },
+      "flow": {
+        "path": "camels/02111180_streamflow_qc.txt",
+        "bytes": 397394,
+        "sha256": "5045b83023a36284596b8729e6f36aab945079e02dadc72a7e2a39414cb09a0a"
+      },
+      "forcing": {
+        "path": "camels/02111180_lump_cida_forcing_leap.txt",
+        "bytes": 755783,
+        "sha256": "cf7c74834139f363d1e03a6ba543af7cee214398deac7d128438a4e098cc3994"
+      }
+    },
+    {
+      "site": "02111500",
+      "topography": {
+        "gauge_id": "02111500",
+        "gauge_lat": "36.175",
+        "gauge_lon": "-81.16889",
+        "elev_mean": "454.02",
+        "slope_mean": "35.95807",
+        "area_gages2": "233.66",
+        "area_geospa_fabric": "233.35"
+      },
+      "flow": {
+        "path": "camels/02111500_streamflow_qc.txt",
+        "bytes": 397538,
+        "sha256": "53db585a74ffcc4bf58be4fc81bd34b8de9718484b2ec976fadd78af56ec6728"
+      },
+      "forcing": {
+        "path": "camels/02111500_lump_cida_forcing_leap.txt",
+        "bytes": 755619,
+        "sha256": "1dd37120c1bd2b78e4c90c98beaeccc340a1c44da8c5f71715dea02e6b501a87"
+      }
+    },
+    {
+      "site": "02112120",
+      "topography": {
+        "gauge_id": "02112120",
+        "gauge_lat": "36.25028",
+        "gauge_lon": "-81.04444",
+        "elev_mean": "460.03",
+        "slope_mean": "35.93547",
+        "area_gages2": "322.27",
+        "area_geospa_fabric": "329.79"
+      },
+      "flow": {
+        "path": "camels/02112120_streamflow_qc.txt",
+        "bytes": 394717,
+        "sha256": "b75372fb32df2a4bf3e5a3d32656a01da546717cdddfced6f7baad39783309b8"
+      },
+      "forcing": {
+        "path": "camels/02112120_lump_cida_forcing_leap.txt",
+        "bytes": 755661,
+        "sha256": "4d0fbea541de931af95a390a2441a6a3f25ff972bc771fbea47a37d89246279e"
+      }
+    },
+    {
+      "site": "02112360",
+      "topography": {
+        "gauge_id": "02112360",
+        "gauge_lat": "36.31139",
+        "gauge_lon": "-80.80722",
+        "elev_mean": "405.86",
+        "slope_mean": "23.71832",
+        "area_gages2": "205.3",
+        "area_geospa_fabric": "206.82"
+      },
+      "flow": {
+        "path": "camels/02112360_streamflow_qc.txt",
+        "bytes": 394080,
+        "sha256": "b67dc077d73e9b1b24f3848d3a15fbc8624deb11e908eebf427a859d68c43472"
+      },
+      "forcing": {
+        "path": "camels/02112360_lump_cida_forcing_leap.txt",
+        "bytes": 755678,
+        "sha256": "c6abf7d79170830a3322bd6165ccdf8464bb6ebb7ad24567af8b7d862004446f"
+      }
+    },
+    {
+      "site": "02118500",
+      "topography": {
+        "gauge_id": "02118500",
+        "gauge_lat": "36.00056",
+        "gauge_lon": "-80.74556",
+        "elev_mean": "336.82",
+        "slope_mean": "18.17467",
+        "area_gages2": "400.53",
+        "area_geospa_fabric": "400.53"
+      },
+      "flow": {
+        "path": "camels/02118500_streamflow_qc.txt",
+        "bytes": 397138,
+        "sha256": "14eb72c88d80b56563f75d45ed71c03a84c909eb232670ffc42faeac43b40828"
+      },
+      "forcing": {
+        "path": "camels/02118500_lump_cida_forcing_leap.txt",
+        "bytes": 756559,
+        "sha256": "a473d314144fe2d71534130c93d73555609cd860223116a3e8c6cd6ffe8c47a2"
+      }
+    },
+    {
+      "site": "02128000",
+      "topography": {
+        "gauge_id": "02128000",
+        "gauge_lat": "35.38722",
+        "gauge_lon": "-79.83139",
+        "elev_mean": "195.23",
+        "slope_mean": "8.97028",
+        "area_gages2": "273.48",
+        "area_geospa_fabric": "271.99"
+      },
+      "flow": {
+        "path": "camels/02128000_streamflow_qc.txt",
+        "bytes": 396554,
+        "sha256": "7e28c204f1c538935e4b9cd799fcf67949392074e6d24050dc337211e34bc2ab"
+      },
+      "forcing": {
+        "path": "camels/02128000_lump_cida_forcing_leap.txt",
+        "bytes": 757626,
+        "sha256": "9f4e4553f8270c3a0803c133dbb38409f3480392120f913bd13592f79527ed9d"
+      }
+    },
+    {
+      "site": "02140991",
+      "topography": {
+        "gauge_id": "02140991",
+        "gauge_lat": "35.83361",
+        "gauge_lon": "-81.71194",
+        "elev_mean": "529.42",
+        "slope_mean": "43.76522",
+        "area_gages2": "521.99",
+        "area_geospa_fabric": "522.11"
+      },
+      "flow": {
+        "path": "camels/02140991_streamflow_qc.txt",
+        "bytes": 336677,
+        "sha256": "278c96ca19b692778f5559a3d1e54d769999be9ff17634af758499562b29a4ba"
+      },
+      "forcing": {
+        "path": "camels/02140991_lump_cida_forcing_leap.txt",
+        "bytes": 756030,
+        "sha256": "9ff9ee1302fd8aefdfd9b658f4237f835c2a389ab933e45f0af1a179d8ea8448"
+      }
+    },
+    {
+      "site": "02143000",
+      "topography": {
+        "gauge_id": "02143000",
+        "gauge_lat": "35.68444",
+        "gauge_lon": "-81.40333",
+        "elev_mean": "399.35",
+        "slope_mean": "27.07084",
+        "area_gages2": "216.67",
+        "area_geospa_fabric": "222.1"
+      },
+      "flow": {
+        "path": "camels/02143000_streamflow_qc.txt",
+        "bytes": 396826,
+        "sha256": "652b19df1b3a10910d61e0c9246ca51fd8949b39793cbff0f245574bbaf55b20"
+      },
+      "forcing": {
+        "path": "camels/02143000_lump_cida_forcing_leap.txt",
+        "bytes": 756984,
+        "sha256": "84da7a7de219fa662168628c8c80a560ea0da6a750d4972d85232599614c9ea6"
+      }
+    },
+    {
+      "site": "02149000",
+      "topography": {
+        "gauge_id": "02149000",
+        "gauge_lat": "35.42345",
+        "gauge_lon": "-82.1115",
+        "elev_mean": "403.91",
+        "slope_mean": "39.54624",
+        "area_gages2": "203.85",
+        "area_geospa_fabric": "203.73"
+      },
+      "flow": {
+        "path": "camels/02149000_streamflow_qc.txt",
+        "bytes": 396534,
+        "sha256": "4feb760af8f7c9dd1fb5c7096e58013952f070ddab8e0a24a559cd7a7fa4af03"
+      },
+      "forcing": {
+        "path": "camels/02149000_lump_cida_forcing_leap.txt",
+        "bytes": 756768,
+        "sha256": "f15a385c523b863028571c4d0bf8c7b80d4cd576d1a0cbb2387ad71b626f3f5c"
+      }
+    },
+    {
+      "site": "02152100",
+      "topography": {
+        "gauge_id": "02152100",
+        "gauge_lat": "35.49306",
+        "gauge_lon": "-81.68222",
+        "elev_mean": "414.31",
+        "slope_mean": "40.11642",
+        "area_gages2": "154.99",
+        "area_geospa_fabric": "156.68"
+      },
+      "flow": {
+        "path": "camels/02152100_streamflow_qc.txt",
+        "bytes": 396772,
+        "sha256": "faf6cfbddf4a49aa649fb208bae4c2f6fd3ae213d24e3633da8731ce2710556f"
+      },
+      "forcing": {
+        "path": "camels/02152100_lump_cida_forcing_leap.txt",
+        "bytes": 756994,
+        "sha256": "f17208cad980cdf5684d3583c22d1445e8215519cc09c9a7b4d9db67096725f1"
+      }
+    },
+    {
+      "site": "02177000",
+      "topography": {
+        "gauge_id": "02177000",
+        "gauge_lat": "34.81398",
+        "gauge_lon": "-83.30599",
+        "elev_mean": "705.59",
+        "slope_mean": "47.86459",
+        "area_gages2": "526.77",
+        "area_geospa_fabric": "527.23"
+      },
+      "flow": {
+        "path": "camels/02177000_streamflow_qc.txt",
+        "bytes": 396624,
+        "sha256": "53fab4d79e8b6283c936c2631c11901f977b0b489dc06afbe56bde1c3bfa1e9b"
+      },
+      "forcing": {
+        "path": "camels/02177000_lump_cida_forcing_leap.txt",
+        "bytes": 756929,
+        "sha256": "613e20ea916e7944a1fbe9ecd2c32066397f07303ec81e5399f1da5dcb9fbd3c"
+      }
+    },
+    {
+      "site": "02215100",
+      "topography": {
+        "gauge_id": "02215100",
+        "gauge_lat": "32.23944",
+        "gauge_lon": "-83.50167",
+        "elev_mean": "113.08",
+        "slope_mean": "4.53352",
+        "area_gages2": "420.29",
+        "area_geospa_fabric": "425.51"
+      },
+      "flow": {
+        "path": "camels/02215100_streamflow_qc.txt",
+        "bytes": 325756,
+        "sha256": "bfacaad325fdf7ab2e528011314aa6f1639916b674dc521ecd50c64e0d716046"
+      },
+      "forcing": {
+        "path": "camels/02215100_lump_cida_forcing_leap.txt",
+        "bytes": 759999,
+        "sha256": "47fabfc321ba40f5c9e4f4fb989113b0ea8aee6a2d1a5173beaa04d0b4ca8366"
+      }
+    },
+    {
+      "site": "02216180",
+      "topography": {
+        "gauge_id": "02216180",
+        "gauge_lat": "31.99139",
+        "gauge_lon": "-82.92194",
+        "elev_mean": "83.53",
+        "slope_mean": "5.30253",
+        "area_gages2": "129.11",
+        "area_geospa_fabric": "128.08"
+      },
+      "flow": {
+        "path": "camels/02216180_streamflow_qc.txt",
+        "bytes": 362754,
+        "sha256": "5b0fb34c08ef4a19779811c71b8e33e169e1005718929428101b1f34f9b39fd7"
+      },
+      "forcing": {
+        "path": "camels/02216180_lump_cida_forcing_leap.txt",
+        "bytes": 760432,
+        "sha256": "2f57af9bd20bece7380aba83886ef52a907ea14e1eac108de947c99b14586a31"
+      }
+    },
+    {
+      "site": "02324400",
+      "topography": {
+        "gauge_id": "02324400",
+        "gauge_lat": "30.09827",
+        "gauge_lon": "-83.47181",
+        "elev_mean": "31.14",
+        "slope_mean": "0.92155",
+        "area_gages2": "176.27",
+        "area_geospa_fabric": "210.24"
+      },
+      "flow": {
+        "path": "camels/02324400_streamflow_qc.txt",
+        "bytes": 396786,
+        "sha256": "a3b4e93e69c74c2769ccae068f8f29336e80f38e3d7e7e8be83c1aa6df8bb75b"
+      },
+      "forcing": {
+        "path": "camels/02324400_lump_cida_forcing_leap.txt",
+        "bytes": 762684,
+        "sha256": "3a4ab0464e6ef22ffe0d23758e38f36d01acda030703dcce5417698d9b03c5cb"
+      }
+    },
+    {
+      "site": "02342933",
+      "topography": {
+        "gauge_id": "02342933",
+        "gauge_lat": "32.01766",
+        "gauge_lon": "-85.29577",
+        "elev_mean": "127.7",
+        "slope_mean": "7.99022",
+        "area_gages2": "290.1",
+        "area_geospa_fabric": "290.04"
+      },
+      "flow": {
+        "path": "camels/02342933_streamflow_qc.txt",
+        "bytes": 360646,
+        "sha256": "9b606403da2671da6996a0f6d8c2267f1ca48bdc335a6b4b7fad65d1c6522346"
+      },
+      "forcing": {
+        "path": "camels/02342933_lump_cida_forcing_leap.txt",
+        "bytes": 760125,
+        "sha256": "bc553cc09f979c6daea101bfdd07e4530921760705bdf7e13f7e2efaaee31148"
+      }
+    },
+    {
+      "site": "02349900",
+      "topography": {
+        "gauge_id": "02349900",
+        "gauge_lat": "32.19556",
+        "gauge_lon": "-83.90222",
+        "elev_mean": "116.19",
+        "slope_mean": "3.41104",
+        "area_gages2": "122.87",
+        "area_geospa_fabric": "124.29"
+      },
+      "flow": {
+        "path": "camels/02349900_streamflow_qc.txt",
+        "bytes": 397092,
+        "sha256": "af0e7a43d75dc93f16628d34c04ed2d116422b9ef200520ad1081215b44b798e"
+      },
+      "forcing": {
+        "path": "camels/02349900_lump_cida_forcing_leap.txt",
+        "bytes": 760074,
+        "sha256": "72905e8b1b7cbd796a547bde935c237681f86a4e590780613b3f6669d198bb44"
+      }
+    },
+    {
+      "site": "02350900",
+      "topography": {
+        "gauge_id": "02350900",
+        "gauge_lat": "31.76444",
+        "gauge_lon": "-84.25333",
+        "elev_mean": "139.77",
+        "slope_mean": "6.74759",
+        "area_gages2": "1365.12",
+        "area_geospa_fabric": "1365.59"
+      },
+      "flow": {
+        "path": "camels/02350900_streamflow_qc.txt",
+        "bytes": 337770,
+        "sha256": "93df9f8e918e5b55887044104f89e5df1ec07ec6422687d4d440c5251d422c2e"
+      },
+      "forcing": {
+        "path": "camels/02350900_lump_cida_forcing_leap.txt",
+        "bytes": 760145,
+        "sha256": "bc1eee7f5c3462b13be69ff24996666b089dda7e0b343887e55e1908afcffe90"
+      }
+    },
+    {
+      "site": "02361000",
+      "topography": {
+        "gauge_id": "02361000",
+        "gauge_lat": "31.34295",
+        "gauge_lon": "-85.61049",
+        "elev_mean": "117.14",
+        "slope_mean": "8.27039",
+        "area_gages2": "1781.61",
+        "area_geospa_fabric": "1779.3"
+      },
+      "flow": {
+        "path": "camels/02361000_streamflow_qc.txt",
+        "bytes": 397066,
+        "sha256": "9ca34863c29d9ceb65e861d5789b87f0847182a6d8dac95f1cd1e1f06a368710"
+      },
+      "forcing": {
+        "path": "camels/02361000_lump_cida_forcing_leap.txt",
+        "bytes": 760596,
+        "sha256": "f393991a2046f7fd60d3df73a1e80169121a4cce5bf4e611a1b3f7b23906bf25"
+      }
+    },
+    {
+      "site": "02363000",
+      "topography": {
+        "gauge_id": "02363000",
+        "gauge_lat": "31.59489",
+        "gauge_lon": "-85.783",
+        "elev_mean": "135.39",
+        "slope_mean": "7.57689",
+        "area_gages2": "1292.51",
+        "area_geospa_fabric": "1292.62"
+      },
+      "flow": {
+        "path": "camels/02363000_streamflow_qc.txt",
+        "bytes": 308906,
+        "sha256": "a4d00cdc1286c99a49759386b3412fcae8fea1dcbd8be00cd0abb5e527d50da1"
+      },
+      "forcing": {
+        "path": "camels/02363000_lump_cida_forcing_leap.txt",
+        "bytes": 760151,
+        "sha256": "8469539006c0f6e03279c44058fc2db3bea1048fc0ba8667917711d2e0a3f7d9"
+      }
+    },
+    {
+      "site": "02369800",
+      "topography": {
+        "gauge_id": "02369800",
+        "gauge_lat": "31.02768",
+        "gauge_lon": "-86.70996",
+        "elev_mean": "72.29",
+        "slope_mean": "4.2203",
+        "area_gages2": "227.51",
+        "area_geospa_fabric": "231.14"
+      },
+      "flow": {
+        "path": "camels/02369800_streamflow_qc.txt",
+        "bytes": 396404,
+        "sha256": "2f1312e4254f5f4f5c7b1d1f930117a0c4c1d7a414fac7e498edaf5c40f39c7b"
+      },
+      "forcing": {
+        "path": "camels/02369800_lump_cida_forcing_leap.txt",
+        "bytes": 761224,
+        "sha256": "720f6996f60bf1e4e4c029d09b5e092654334923d18ebb0fea051520fe7d2a9e"
+      }
+    },
+    {
+      "site": "02371500",
+      "topography": {
+        "gauge_id": "02371500",
+        "gauge_lat": "31.5735",
+        "gauge_lon": "-86.25162",
+        "elev_mean": "125.86",
+        "slope_mean": "7.42604",
+        "area_gages2": "1292.79",
+        "area_geospa_fabric": "1257.42"
+      },
+      "flow": {
+        "path": "camels/02371500_streamflow_qc.txt",
+        "bytes": 396596,
+        "sha256": "4f76715d7aa45c70dc1d6dc241ee3af9c0a1f69067ca989af29d3c99a858b50d"
+      },
+      "forcing": {
+        "path": "camels/02371500_lump_cida_forcing_leap.txt",
+        "bytes": 760166,
+        "sha256": "3d18532ee5dd785f9550fde4aefa3796ed1122412a2bcaee873e05b34906b2a1"
+      }
+    },
+    {
+      "site": "02374500",
+      "topography": {
+        "gauge_id": "02374500",
+        "gauge_lat": "31.4185",
+        "gauge_lon": "-86.98664",
+        "elev_mean": "109.86",
+        "slope_mean": "7.40892",
+        "area_gages2": "445.72",
+        "area_geospa_fabric": "458.23"
+      },
+      "flow": {
+        "path": "camels/02374500_streamflow_qc.txt",
+        "bytes": 396804,
+        "sha256": "44330808297ff3383ff71c40f82f64f7a7c450ce8ed1fc4e970038ede72da4b9"
+      },
+      "forcing": {
+        "path": "camels/02374500_lump_cida_forcing_leap.txt",
+        "bytes": 760595,
+        "sha256": "c5b7c2a22f65ad0e7d3b14dfc03999679123b20080040da4d2b84c0625022d28"
+      }
+    },
+    {
+      "site": "02408540",
+      "topography": {
+        "gauge_id": "02408540",
+        "gauge_lat": "32.91679",
+        "gauge_lon": "-86.27025",
+        "elev_mean": "242.26",
+        "slope_mean": "15.57552",
+        "area_gages2": "682.41",
+        "area_geospa_fabric": "683.86"
+      },
+      "flow": {
+        "path": "camels/02408540_streamflow_qc.txt",
+        "bytes": 388172,
+        "sha256": "0b4de08ad21983f049786ff01f99be48547100dfcefea6213314cf15868d921a"
+      },
+      "forcing": {
+        "path": "camels/02408540_lump_cida_forcing_leap.txt",
+        "bytes": 758972,
+        "sha256": "620098a1b93701f1631b2b1a07520d18d31f17cbf079e647a7e2bd9692c09cb2"
+      }
+    },
+    {
+      "site": "02422500",
+      "topography": {
+        "gauge_id": "02422500",
+        "gauge_lat": "32.58291",
+        "gauge_lon": "-86.9036",
+        "elev_mean": "144.84",
+        "slope_mean": "11.05647",
+        "area_gages2": "527.55",
+        "area_geospa_fabric": "599.95"
+      },
+      "flow": {
+        "path": "camels/02422500_streamflow_qc.txt",
+        "bytes": 396940,
+        "sha256": "214cb7b4cea1189428648cfd3718211ee174eec13579f86d4b89a86e1be12953"
+      },
+      "forcing": {
+        "path": "camels/02422500_lump_cida_forcing_leap.txt",
+        "bytes": 759551,
+        "sha256": "0ac91c9e51bee1b8408e2870769742155611114af5167238d0439790d19a27ea"
+      }
+    },
+    {
+      "site": "02427250",
+      "topography": {
+        "gauge_id": "02427250",
+        "gauge_lat": "31.99626",
+        "gauge_lon": "-87.06832",
+        "elev_mean": "102.61",
+        "slope_mean": "6.93052",
+        "area_gages2": "675.24",
+        "area_geospa_fabric": "680.64"
+      },
+      "flow": {
+        "path": "camels/02427250_streamflow_qc.txt",
+        "bytes": 286277,
+        "sha256": "6940f2953a6a94c1206702a5f1462963090406427312ce875ae1d76384d36fa2"
+      },
+      "forcing": {
+        "path": "camels/02427250_lump_cida_forcing_leap.txt",
+        "bytes": 760292,
+        "sha256": "3e210bdf958dd9e76a070a326a814cb71d9047022d307a7c4ae97f2904e26d93"
+      }
+    },
+    {
+      "site": "02464000",
+      "topography": {
+        "gauge_id": "02464000",
+        "gauge_lat": "33.47928",
+        "gauge_lon": "-87.59723",
+        "elev_mean": "143.69",
+        "slope_mean": "9.66599",
+        "area_gages2": "578.94",
+        "area_geospa_fabric": "581.79"
+      },
+      "flow": {
+        "path": "camels/02464000_streamflow_qc.txt",
+        "bytes": 396590,
+        "sha256": "468fd655a5b3679785f859e849639c1be39d66cc7f03ebe633254fc4a6c39469"
+      },
+      "forcing": {
+        "path": "camels/02464000_lump_cida_forcing_leap.txt",
+        "bytes": 758941,
+        "sha256": "e9a94a719888516cdab6411c0efc8dc029af0367483ef8eebf7b832a751ae0e0"
+      }
+    },
+    {
+      "site": "02464360",
+      "topography": {
+        "gauge_id": "02464360",
+        "gauge_lat": "33.42484",
+        "gauge_lon": "-87.64251",
+        "elev_mean": "114.12",
+        "slope_mean": "8.63619",
+        "area_gages2": "148.62",
+        "area_geospa_fabric": "148.99"
+      },
+      "flow": {
+        "path": "camels/02464360_streamflow_qc.txt",
+        "bytes": 320657,
+        "sha256": "41a518ab90122f8933b5e11640d47b3675057144542150028dc978ab6b1d752e"
+      },
+      "forcing": {
+        "path": "camels/02464360_lump_cida_forcing_leap.txt",
+        "bytes": 759124,
+        "sha256": "931b4881c4228e5f88c718e27b17d8fefb01b8d71538025e6ce59e7b71d3bce2"
+      }
+    },
+    {
+      "site": "02479155",
+      "topography": {
+        "gauge_id": "02479155",
+        "gauge_lat": "31.02528",
+        "gauge_lon": "-89.01667",
+        "elev_mean": "70.21",
+        "slope_mean": "6.65609",
+        "area_gages2": "137.28",
+        "area_geospa_fabric": "138.17"
+      },
+      "flow": {
+        "path": "camels/02479155_streamflow_qc.txt",
+        "bytes": 396750,
+        "sha256": "edc6401890049da1a26bda5fa38e3adfc35643a3eb51908256112d4350f6344f"
+      },
+      "forcing": {
+        "path": "camels/02479155_lump_cida_forcing_leap.txt",
+        "bytes": 761172,
+        "sha256": "b08bc00d995b010d99acdc65eeea4edd1de414c1354ad13fd8fff93a26423bbc"
+      }
+    },
+    {
+      "site": "06803510",
+      "topography": {
+        "gauge_id": "06803510",
+        "gauge_lat": "40.89311",
+        "gauge_lon": "-96.68155",
+        "elev_mean": "373.26",
+        "slope_mean": "8.11686",
+        "area_gages2": "113.28",
+        "area_geospa_fabric": "118.28"
+      },
+      "flow": {
+        "path": "camels/06803510_streamflow_qc.txt",
+        "bytes": 399326,
+        "sha256": "0ae79cbb8acfdf3c9f6e2ec9d6164d0f5db794da4600fe0ffcb3e398c6fb258c"
+      },
+      "forcing": {
+        "path": "camels/06803510_lump_cida_forcing_leap.txt",
+        "bytes": 756102,
+        "sha256": "de70128bef5c1ffca699964d364b6a4ae20457270e3a196a799c9ea2990c4ae3"
+      }
+    },
+    {
+      "site": "06876700",
+      "topography": {
+        "gauge_id": "06876700",
+        "gauge_lat": "39.13907",
+        "gauge_lon": "-97.83696",
+        "elev_mean": "448.53",
+        "slope_mean": "8.37527",
+        "area_gages2": "1056.44",
+        "area_geospa_fabric": "1054.05"
+      },
+      "flow": {
+        "path": "camels/06876700_streamflow_qc.txt",
+        "bytes": 397980,
+        "sha256": "cbefa0ac36dfdf567d45e20e67af305a5a0bea2c4e2c90bfb99f509561ec32ba"
+      },
+      "forcing": {
+        "path": "camels/06876700_lump_cida_forcing_leap.txt",
+        "bytes": 755892,
+        "sha256": "7e8122b108d7448a80cccbb923bf9b975010a0052e8b6fc0ca9656aa93942e60"
+      }
+    },
+    {
+      "site": "06892000",
+      "topography": {
+        "gauge_id": "06892000",
+        "gauge_lat": "39.11633",
+        "gauge_lon": "-95.01088",
+        "elev_mean": "304.55",
+        "slope_mean": "9.14485",
+        "area_gages2": "1092.72",
+        "area_geospa_fabric": "1091.6"
+      },
+      "flow": {
+        "path": "camels/06892000_streamflow_qc.txt",
+        "bytes": 398348,
+        "sha256": "09ab4c554bce915d5e9b87f7817d981e6463cafb5824bb665401006d1f684aa1"
+      },
+      "forcing": {
+        "path": "camels/06892000_lump_cida_forcing_leap.txt",
+        "bytes": 756545,
+        "sha256": "7f65e53890351b382e46f7282ccd58e1211a7fe14e72bbdf7ccba49a1f703371"
+      }
+    },
+    {
+      "site": "06910800",
+      "topography": {
+        "gauge_id": "06910800",
+        "gauge_lat": "38.56701",
+        "gauge_lon": "-95.96163",
+        "elev_mean": "376.84",
+        "slope_mean": "6.45264",
+        "area_gages2": "444.6",
+        "area_geospa_fabric": "444.58"
+      },
+      "flow": {
+        "path": "camels/06910800_streamflow_qc.txt",
+        "bytes": 396748,
+        "sha256": "b2ef4241e8e10c58254be09e89c61b66f92b9bcc3bbaeb442f07ef2a44e7a1b4"
+      },
+      "forcing": {
+        "path": "camels/06910800_lump_cida_forcing_leap.txt",
+        "bytes": 756515,
+        "sha256": "7f16eec4d5277b7b54c73cb447dacbae60473ff7b640e36a950d20432ba5c452"
+      }
+    },
+    {
+      "site": "12035000",
+      "topography": {
+        "gauge_id": "12035000",
+        "gauge_lat": "47.00065",
+        "gauge_lon": "-123.49488",
+        "elev_mean": "149.3",
+        "slope_mean": "29.3479",
+        "area_gages2": "769.9",
+        "area_geospa_fabric": "768.98"
+      },
+      "flow": {
+        "path": "camels/12035000_streamflow_qc.txt",
+        "bytes": 396486,
+        "sha256": "17fff615818b2d63ec8fc6d3a93b891d2cb0243e0f3644ac7864cd7d5623c055"
+      },
+      "forcing": {
+        "path": "camels/12035000_lump_cida_forcing_leap.txt",
+        "bytes": 747244,
+        "sha256": "28a0ce82a5d7c50ab8886adb10140abe16945d71e369d70f57450578d3161a38"
+      }
+    },
+    {
+      "site": "12056500",
+      "topography": {
+        "gauge_id": "12056500",
+        "gauge_lat": "47.51426",
+        "gauge_lon": "-123.32989",
+        "elev_mean": "775.17",
+        "slope_mean": "160.23749",
+        "area_gages2": "146.97",
+        "area_geospa_fabric": "147.55"
+      },
+      "flow": {
+        "path": "camels/12056500_streamflow_qc.txt",
+        "bytes": 396580,
+        "sha256": "4407675526d61bc4333bcf75502d7b9233ff87d266166d1846f49d03aef7449e"
+      },
+      "forcing": {
+        "path": "camels/12056500_lump_cida_forcing_leap.txt",
+        "bytes": 746356,
+        "sha256": "a88c92581f763c657a6018e9d6c0ad31d70f9e8091f3392b1be8e1e54090780f"
+      }
+    },
+    {
+      "site": "12092000",
+      "topography": {
+        "gauge_id": "12092000",
+        "gauge_lat": "46.90372",
+        "gauge_lon": "-122.03511",
+        "elev_mean": "1330.94",
+        "slope_mean": "172.20201",
+        "area_gages2": "240.88",
+        "area_geospa_fabric": "241.13"
+      },
+      "flow": {
+        "path": "camels/12092000_streamflow_qc.txt",
+        "bytes": 397748,
+        "sha256": "fa53a3077adb28bbc8de66badf03f2c9fb7fb5312431f74d65d806d308481bf0"
+      },
+      "forcing": {
+        "path": "camels/12092000_lump_cida_forcing_leap.txt",
+        "bytes": 746547,
+        "sha256": "f6d29a829ad21fbeaad7243734b167cb09bc7cea295886e10f3a84285bbcd304"
+      }
+    },
+    {
+      "site": "12095000",
+      "topography": {
+        "gauge_id": "12095000",
+        "gauge_lat": "47.13955",
+        "gauge_lon": "-122.09261",
+        "elev_mean": "757.39",
+        "slope_mean": "103.55868",
+        "area_gages2": "205.84",
+        "area_geospa_fabric": "233.35"
+      },
+      "flow": {
+        "path": "camels/12095000_streamflow_qc.txt",
+        "bytes": 311726,
+        "sha256": "d137ed6e37623eb810523d336db1e7e4711b8adb07b5815b33f6a5a4796a1404"
+      },
+      "forcing": {
+        "path": "camels/12095000_lump_cida_forcing_leap.txt",
+        "bytes": 745638,
+        "sha256": "0dda9fd7dfaae941ec5eddf5115dee0aaf169ea3c7a132100c894da4869951bd"
+      }
+    },
+    {
+      "site": "12115000",
+      "topography": {
+        "gauge_id": "12115000",
+        "gauge_lat": "47.37011",
+        "gauge_lon": "-121.6251",
+        "elev_mean": "900.07",
+        "slope_mean": "130.41888",
+        "area_gages2": "102.8",
+        "area_geospa_fabric": "111.01"
+      },
+      "flow": {
+        "path": "camels/12115000_streamflow_qc.txt",
+        "bytes": 398398,
+        "sha256": "904cf614990ca3ce8f9fb489c346cbb4e87d7132d9b4634c4f8b838a4d945a05"
+      },
+      "forcing": {
+        "path": "camels/12115000_lump_cida_forcing_leap.txt",
+        "bytes": 745564,
+        "sha256": "d43b753c9f4f97834cd62e4884f4644ded12e4f7e0a373a869bf99d9d18bad66"
+      }
+    },
+    {
+      "site": "12141300",
+      "topography": {
+        "gauge_id": "12141300",
+        "gauge_lat": "47.48594",
+        "gauge_lon": "-121.64788",
+        "elev_mean": "1068.4",
+        "slope_mean": "165.09819",
+        "area_gages2": "401.51",
+        "area_geospa_fabric": "404.08"
+      },
+      "flow": {
+        "path": "camels/12141300_streamflow_qc.txt",
+        "bytes": 396848,
+        "sha256": "3a5a4bc225591c441654b2e8a9ff595ffb7a6c0459e18366e4697ca1f3f7f103"
+      },
+      "forcing": {
+        "path": "camels/12141300_lump_cida_forcing_leap.txt",
+        "bytes": 745735,
+        "sha256": "1b62247f3d49ce95085a790b5db95b4d6b83f1f2e9115435bd9743cf08878920"
+      }
+    },
+    {
+      "site": "12186000",
+      "topography": {
+        "gauge_id": "12186000",
+        "gauge_lat": "48.16872",
+        "gauge_lon": "-121.47067",
+        "elev_mean": "1226.29",
+        "slope_mean": "172.55716",
+        "area_gages2": "398.44",
+        "area_geospa_fabric": "398.63"
+      },
+      "flow": {
+        "path": "camels/12186000_streamflow_qc.txt",
+        "bytes": 396670,
+        "sha256": "9c22b19dbe721ca858c4bcdba93e47aca4cbc818632bce3802ba5827e66c4702"
+      },
+      "forcing": {
+        "path": "camels/12186000_lump_cida_forcing_leap.txt",
+        "bytes": 745895,
+        "sha256": "3a100bc81a1bb0f4072e93680ae935889d86131a77035b68cd43b04e9a777ae2"
+      }
+    },
+    {
+      "site": "12414500",
+      "topography": {
+        "gauge_id": "12414500",
+        "gauge_lat": "47.27464",
+        "gauge_lon": "-116.18905",
+        "elev_mean": "1381.41",
+        "slope_mean": "104.37793",
+        "area_gages2": "2678.97",
+        "area_geospa_fabric": "2660.37"
+      },
+      "flow": {
+        "path": "camels/12414500_streamflow_qc.txt",
+        "bytes": 399012,
+        "sha256": "fd20af220f339cacbf16e5a75521a2c811b903fa9aa81719e85368e2ca373671"
+      },
+      "forcing": {
+        "path": "camels/12414500_lump_cida_forcing_leap.txt",
+        "bytes": 747445,
+        "sha256": "d016973634444bf90ae5322158b974bc56be1ca3cd10be7ae8b5f34e3e3b352b"
+      }
+    },
+    {
+      "site": "12488500",
+      "topography": {
+        "gauge_id": "12488500",
+        "gauge_lat": "46.97762",
+        "gauge_lon": "-121.1687",
+        "elev_mean": "1452.54",
+        "slope_mean": "143.91948",
+        "area_gages2": "205.17",
+        "area_geospa_fabric": "206.11"
+      },
+      "flow": {
+        "path": "camels/12488500_streamflow_qc.txt",
+        "bytes": 397536,
+        "sha256": "d76ebb7d169554c06623ded4b1cd54bc8e8db37635b1bcbe1ff52e029151bbc9"
+      },
+      "forcing": {
+        "path": "camels/12488500_lump_cida_forcing_leap.txt",
+        "bytes": 745995,
+        "sha256": "8138cd40880e2c210fd3e82c4a4465e41bcbcc9fa28dda55d9596b57df175a51"
+      }
+    },
+    {
+      "site": "13337000",
+      "topography": {
+        "gauge_id": "13337000",
+        "gauge_lat": "46.15083",
+        "gauge_lon": "-115.58722",
+        "elev_mean": "1548.18",
+        "slope_mean": "120.82851",
+        "area_gages2": "3053.42",
+        "area_geospa_fabric": "3052.66"
+      },
+      "flow": {
+        "path": "camels/13337000_streamflow_qc.txt",
+        "bytes": 397550,
+        "sha256": "7e139f5302c66a8b741cbafd4a3842425df6afaca6695cd75ec248879966033a"
+      },
+      "forcing": {
+        "path": "camels/13337000_lump_cida_forcing_leap.txt",
+        "bytes": 747863,
+        "sha256": "03f47d537ff03445dbbf7b717d81a7ebc09665955eaefb7e9c485626e2c558b5"
+      }
+    },
+    {
+      "site": "13340600",
+      "topography": {
+        "gauge_id": "13340600",
+        "gauge_lat": "46.84047",
+        "gauge_lon": "-115.6207",
+        "elev_mean": "1417.79",
+        "slope_mean": "109.15233",
+        "area_gages2": "3354.62",
+        "area_geospa_fabric": "3354.61"
+      },
+      "flow": {
+        "path": "camels/13340600_streamflow_qc.txt",
+        "bytes": 397152,
+        "sha256": "8853d43743dd2bd3708e75db317f420fb71c6001d24d87d4230e2fe4e6b22f43"
+      },
+      "forcing": {
+        "path": "camels/13340600_lump_cida_forcing_leap.txt",
+        "bytes": 747702,
+        "sha256": "15debc0147553548c8a57efff32a8d82e51b9789ef34bc3749d58f82b42a05e8"
+      }
+    },
+    {
+      "site": "14137000",
+      "topography": {
+        "gauge_id": "14137000",
+        "gauge_lat": "45.39956",
+        "gauge_lon": "-122.13731",
+        "elev_mean": "1054.8",
+        "slope_mean": "110.72043",
+        "area_gages2": "674.24",
+        "area_geospa_fabric": "676.44"
+      },
+      "flow": {
+        "path": "camels/14137000_streamflow_qc.txt",
+        "bytes": 397602,
+        "sha256": "249fd93e100e5d74612cfe14152b4db0e335e66b7db55d0738b626de8cf36d5f"
+      },
+      "forcing": {
+        "path": "camels/14137000_lump_cida_forcing_leap.txt",
+        "bytes": 745737,
+        "sha256": "d1f4870bfac475359ec9d184b834091a011367549de97cff424527696c0d16b3"
+      }
+    }
+  ],
+  "topography_source": {
+    "path": "metadata/site-attributes.json",
+    "bytes": 19669,
+    "sha256": "134a6e97992ca03be42daee22c88b3b47c710dc9d49c8ecaac3ce9b383155084"
+  },
+  "weather": {
+    "cache": "weather",
+    "metadata": {
+      "path": "metadata/weather.zmetadata.json",
+      "bytes": 3903,
+      "sha256": "07e0c558cd57d818831a39b3d419c04383b7c3a8709680ae53c0ae396259ce9e"
+    },
+    "coordinate_audit": {
+      "path": "weather/coordinate-audit.json",
+      "bytes": 1994,
+      "sha256": "82197af46958df5be77f30360bdb3c648897a33898430edba4abf83e1afd167d"
+    }
+  },
+  "provenance": {
+    "camels_zip_url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+    "weather_metadata_url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/.zmetadata",
+    "source_manifest_sha256": "45e032eb1b26051f69e139d5ee8a41d3c1f5cb9921de810b688a2d9cfa237f15",
+    "reservation_sha256": "91359c53a19d6810645d3af3f0ef4f14731e5da7be03bafc46b0f6ae4f7413cf",
+    "effective_cohort_sha256": "9d577a912a81c8529df44b8db845927977280560b96c24032b781f709a2aa26a",
+    "scope": "Source recipe for reproducing this fixed cohort; no new cohort was selected"
+  }
+}

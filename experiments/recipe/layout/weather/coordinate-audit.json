@@ -1,0 +1,44 @@
+{
+  "metadata_sha256": "07e0c558cd57d818831a39b3d419c04383b7c3a8709680ae53c0ae396259ce9e",
+  "coordinate_sources": [
+    {
+      "path": "weather/coordinates/basin-0.bin",
+      "bytes": 14739,
+      "sha256": "9f0a63add30eb4a7a619ac93f7f485d11fe221221199440fbd616b467b77c392",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/0"
+    },
+    {
+      "path": "weather/coordinates/basin-1.bin",
+      "bytes": 15213,
+      "sha256": "613bc9b3ae22a0152b77659f365b88cfd7a1bb954b68314c919cb967e013699f",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/1"
+    },
+    {
+      "path": "weather/coordinates/basin-2.bin",
+      "bytes": 16521,
+      "sha256": "25633a661a6ba4e8f22f33fe5ef7140034efbfe413945bd0cf76c3239e6f269a",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/2"
+    },
+    {
+      "path": "weather/coordinates/basin-3.bin",
+      "bytes": 16192,
+      "sha256": "fde00085a04f4f81fe4a0d302fb3180f5ee6cec72e3503f9b9f3ba9dd7d80340",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/3"
+    },
+    {
+      "path": "weather/coordinates/date-0.bin",
+      "bytes": 835,
+      "sha256": "520dff4783e19ae9ddca02021eabb4a540ff2dacd447a4393965834f41b0693d",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/date/0"
+    },
+    {
+      "path": "weather/coordinates/lead_time-0.bin",
+      "bytes": 56,
+      "sha256": "a7171b347c1b5407bad04af0ac03f1f6a6d21dd300075efd7fec81f504d1d758",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/lead_time/0"
+    }
+  ],
+  "bytes_per_uncompressed_chunk": 72065024,
+  "source_audit_sha256": "3ece429e1c44fbb570fe7b12d339ece50f482a161c1fcbc93cd7abad055fcc4b",
+  "scope": "Complete coordinate identity with relocated paths; no legacy subset selection is reused"
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runoff-response"
+version = "0.1.0.dev0"
+description = "Ensemble-aware residual adaptation for daily streamflow forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "third_party/licenses/*.txt"]
+keywords = ["streamflow-forecasting", "runoff-prediction", "ensemble-learning", "hydrology"]
+dependencies = ["numpy>=1.26", "torch>=2.5", "psutil>=5.9", "threadpoolctl>=3.2"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+raw-data = ["numcodecs>=0.12", "joblib>=1.4", "scikit-learn>=1.4"]
+calibration = ["scipy>=1.10"]
+
+[project.scripts]
+runoff-response = "runoff_response.cli:main"
+
+[project.urls]
+Repository = "https://github.com/yixin0724/ensemble-aware-residual-adaptation"
+
+[tool.setuptools.packages.find]
+where = ["src"]

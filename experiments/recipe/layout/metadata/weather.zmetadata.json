@@ -1,0 +1,126 @@
+{
+    "metadata": {
+        ".zattrs": {
+            "Citation": "CHIRPS-GEFS Precipitation Forecasts https://doi.org/10.15780/G2PH2M (2021). Data was accessed on February 2024.\nHarrison, L., Landsfeld, M., Husak, G. et al. Advancing early warning capabilities with CHIRPS-compatible NCEP GEFS precipitation forecasts. Sci Data 9, 375 (2022). https://doi.org/10.1038/s41597-022-01468-2",
+            "License": "CHIRPS-GEFS is in the public domain, as registered with Creative Commons, and is under a Creative Commons Attribution 4.0 International License. To the extent possible under the law, Marty Landsfeld has waived all copyright and related or neighboring rights to CHIRPS-GEFS. This work is published from: the United States.",
+            "Product": "CHIRPS-GEFS",
+            "Released": "2024-11-18",
+            "Sources": "CHIRPS-compatible GEFS precipitation forecasts for anticipating flood and drought hazards, by UCSB. https://www.chc.ucsb.edu/data/chirps-gefs",
+            "Units": "precipitation [mm]",
+            "Version": "1.1"
+        },
+        ".zgroup": {
+            "zarr_format": 2
+        },
+        "basin/.zarray": {
+            "chunks": [
+                4664
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<U22",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                18655
+            ],
+            "zarr_format": 2
+        },
+        "basin/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "basin"
+            ]
+        },
+        "chirpsgefs_precipitation/.zarray": {
+            "chunks": [
+                128,
+                8797,
+                16
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                18655,
+                8797,
+                16
+            ],
+            "zarr_format": 2
+        },
+        "chirpsgefs_precipitation/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "basin",
+                "date",
+                "lead_time"
+            ]
+        },
+        "date/.zarray": {
+            "chunks": [
+                9497
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                8797
+            ],
+            "zarr_format": 2
+        },
+        "date/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "date"
+            ],
+            "calendar": "proleptic_gregorian",
+            "units": "days since 1999-01-01"
+        },
+        "lead_time/.zarray": {
+            "chunks": [
+                16
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                16
+            ],
+            "zarr_format": 2
+        },
+        "lead_time/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "lead_time"
+            ],
+            "units": "days"
+        }
+    },
+    "zarr_consolidated_format": 1
+}

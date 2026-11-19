@@ -1,0 +1,16 @@
+# Component and reference-code attribution
+
+The project draws on the methods and reference implementations below. The [reviewed source record](reviewed-code-identities.json) identifies the corresponding project files and records their source versions and attribution changes.
+
+| Component | Primary source and reference implementation | Adaptation in this study |
+| --- | --- | --- |
+| Component supervision and C/R/Z controls | Jaffa et al., [two-part models](https://pmc.ncbi.nlm.nih.gov/articles/PMC6219033/); Gneiting, [point forecasts](https://doi.org/10.1198/jasa.2011.r10138) | Signed residual components around a historical anchor; identities and standard scoring principles retain their prior attribution |
+| Residual MLP and TiDE | Das et al., [TiDE](https://arxiv.org/abs/2304.08424); Google Research [fixed source](https://github.com/google-research/google-research/blob/0eebfd403ba438bfd14cb70b9b24a7745c997083/tide/models.py) | PyTorch historical blocks and two endpoint-specific forecasts, under this study's information restrictions |
+| FiLM-Huber | Perez et al., [FiLM](https://arxiv.org/abs/1709.07871); [author repository](https://github.com/ethanjperez/film/tree/fe43ddf8a22b339dcca2efa07091ce9d498955cf) | Known-basin embeddings produce bounded feature scaling and shifting; the observed interface differs from the visual reasoning implementation |
+| CMAL | Klotz et al., [HESS 2022](https://doi.org/10.5194/hess-26-1673-2022); [NeuralHydrology](https://github.com/neuralhydrology/neuralhydrology/tree/9528d1d13eb82c9f038ee489d43784bc7aeb08cc) | Direct component-mean parameterization and numerical handling for this task; not a reproduction of the original hydrological experiment |
+| Forecast-aware LSTM | Nearing et al., [Nature 2024](https://doi.org/10.1038/s41586-024-07145-1); NH Handoff/Sequential implementations as comparisons | Separate historical and forecast LSTMs with hidden/cell handoff, historical Q input and endpoint point targets |
+| Fixed-background risk adaptation | Brown et al., [JMLR 2005](https://www.jmlr.org/papers/v6/brown05a.html); Jeffares et al., [Joint Training of Deep Ensembles Fails Due to Learner Collusion, v2](https://arxiv.org/abs/2301.11323v2) | The project's implementation optimizes the full heterogeneous combination with a member-change penalty, while freezing the background models |
+
+Reference-code licenses retained verbatim in [licenses/](licenses) are NeuralHydrology BSD-3-Clause (two recorded commits), Google Research Apache-2.0, and the FiLM author repository's CC BY-NC 4.0. Each applies to its corresponding reference material. Use of a paper's idea alone does not automatically apply the reference repository's license to this project; conversely, a citation does not replace obligations for adopted code.
+
+The project's implementation uses [Apache-2.0](../LICENSE), with attribution retained in [NOTICE](../NOTICE). The [source assessment](source-assessment.md) records the inspected FiLM implementation and the basis for distinguishing the project module from the authors' visual-reasoning code. The [licensing guide](../docs/licensing.md) states the scope for software, metadata, and manuscripts. The repository retains reference license texts and installs dependencies through the package manager; upstream model repositories and dependency binaries are not bundled.

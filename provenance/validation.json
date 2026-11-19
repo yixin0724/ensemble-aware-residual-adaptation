@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-11-19T03:53:25.645647+00:00",
+  "python": "3.12.10",
+  "system": "Darwin",
+  "machine": "arm64",
+  "pinned_dependencies_checked": 29,
+  "frozen_runtime_sources": 240,
+  "unchanged_original_runtime_sources": 237,
+  "portability_modified_sources": [
+    "src/runoff_response/gefs_streaming.py"
+  ],
+  "license_notice_modified_sources": [
+    "src/runoff_response/dense.py",
+    "src/runoff_response/tide_endpoint.py"
+  ],
+  "notice_changes_preserve_python_ast": true,
+  "source_license": "Apache-2.0",
+  "packaged_license_files": [
+    "LICENSE",
+    "NOTICE",
+    "third_party/licenses/FiLM-CC-BY-NC-4.0.txt",
+    "third_party/licenses/Google-Research-Apache-2.0.txt",
+    "third_party/licenses/NeuralHydrology-2020-BSD-3-Clause.txt",
+    "third_party/licenses/NeuralHydrology-2021-BSD-3-Clause.txt"
+  ],
+  "wheel_license_expression_verified": true,
+  "installed_license_contents_verified": true,
+  "additional_analysis_sources": 2,
+  "installed_python_sources": 211,
+  "installed_imports": 9,
+  "artificial_tests": 72,
+  "source_raw_files": 137,
+  "full_plan_stages": 245,
+  "full_plan_jobs_and_schedule_identical": true,
+  "unexpected_workspace_reads": 0,
+  "moved_to_directory_with_spaces": true,
+  "relative_cli_paths_checked": true,
+  "absolute_path_findings": 0,
+  "pdf_files_checked": 2,
+  "pdf_checks": [
+    "text",
+    "metadata",
+    "links",
+    "attachments"
+  ],
+  "real_training_started": false,
+  "data_downloaded": false,
+  "public_release": false,
+  "runtime_manifest_sha256": "ca97464222cb3cf6b1e5b08b6ba15e425777cda291fb211b8acc4044087bc861",
+  "package_repository_url_checked": "https://github.com/yixin0724/ensemble-aware-residual-adaptation",
+  "scope": "Checked the reorganized distribution, moved-directory tests and plan, PDF content, and a freshly installed wheel including license contents. Numerical source definitions and evidence match the preceding portable distribution. No new numerical replay or live data retrieval.",
+  "tested_helpers": [
+    {
+      "path": "scripts/prepare_data.py",
+      "sha256": "efc4b5a27353025338d8a7bbab22cd085191657341165685a9ad77c39f7392fc"
+    },
+    {
+      "path": "scripts/prepare_run.py",
+      "sha256": "2a9e26920b0b88b19db3518c3e04e21c4233b3eb46a336e4340ebb8fd42021cf"
+    },
+    {
+      "path": "scripts/rebuild_historical.py",
+      "sha256": "429df1e44205b1f4732453c5dc6f9ed1e35d6acf00d1d9363fa5ad206bf6f164"
+    },
+    {
+      "path": "scripts/run_checks.py",
+      "sha256": "ef8c3c161ea8ebbd91f1e72a99e1fe2cd5206642ab9856ce808c68ff2a7c3878"
+    },
+    {
+      "path": "scripts/summarize_results.py",
+      "sha256": "39c891aa32eefecd4d6fae75fa35932ac3c92329d0cdd44b83954511bac3fbee"
+    },
+    {
+      "path": "scripts/verify_repository.py",
+      "sha256": "9ae8b11c0e38832a020d6cb0f45199f8b0984ef612426cf7ecb84de8a3b84b42"
+    }
+  ]
+}

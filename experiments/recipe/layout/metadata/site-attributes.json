@@ -1,0 +1,789 @@
+{
+  "source_urls": [
+    "https://zenodo.org/records/15529996",
+    "https://doi.org/10.5194/hess-21-5293-2017"
+  ],
+  "source_reservation_sha256": "91359c53a19d6810645d3af3f0ef4f14731e5da7be03bafc46b0f6ae4f7413cf",
+  "sites": [
+    {
+      "site": "01440400",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01440400",
+        "gauge_lat": "41.08481",
+        "gauge_lon": "-75.21462",
+        "elev_mean": "334.06",
+        "slope_mean": "26.46515",
+        "area_gages2": "175.21",
+        "area_geospa_fabric": "178.98"
+      }
+    },
+    {
+      "site": "01532000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01532000",
+        "gauge_lat": "41.70702",
+        "gauge_lon": "-76.48467",
+        "elev_mean": "507.14",
+        "slope_mean": "40.91626",
+        "area_gages2": "553.94",
+        "area_geospa_fabric": "556.68"
+      }
+    },
+    {
+      "site": "01547700",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01547700",
+        "gauge_lat": "41.05951",
+        "gauge_lon": "-77.60583",
+        "elev_mean": "353.57",
+        "slope_mean": "43.0263",
+        "area_gages2": "113.54",
+        "area_geospa_fabric": "115.19"
+      }
+    },
+    {
+      "site": "01550000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01550000",
+        "gauge_lat": "41.41841",
+        "gauge_lon": "-77.03275",
+        "elev_mean": "455.41",
+        "slope_mean": "46.28526",
+        "area_gages2": "452.68",
+        "area_geospa_fabric": "456.32"
+      }
+    },
+    {
+      "site": "01552000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01552000",
+        "gauge_lat": "41.32508",
+        "gauge_lon": "-76.91246",
+        "elev_mean": "461.43",
+        "slope_mean": "37.27533",
+        "area_gages2": "1129.49",
+        "area_geospa_fabric": "1129.55"
+      }
+    },
+    {
+      "site": "01596500",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01596500",
+        "gauge_lat": "39.57006",
+        "gauge_lon": "-79.10194",
+        "elev_mean": "663.42",
+        "slope_mean": "53.96684",
+        "area_gages2": "124.65",
+        "area_geospa_fabric": "127.51"
+      }
+    },
+    {
+      "site": "01632000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01632000",
+        "gauge_lat": "38.63706",
+        "gauge_lon": "-78.8528",
+        "elev_mean": "543.76",
+        "slope_mean": "51.70815",
+        "area_gages2": "543.36",
+        "area_geospa_fabric": "547.28"
+      }
+    },
+    {
+      "site": "01632900",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01632900",
+        "gauge_lat": "38.69345",
+        "gauge_lon": "-78.64279",
+        "elev_mean": "417.29",
+        "slope_mean": "48.62437",
+        "area_gages2": "245.05",
+        "area_geospa_fabric": "249.2"
+      }
+    },
+    {
+      "site": "01639500",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01639500",
+        "gauge_lat": "39.61236",
+        "gauge_lon": "-77.23744",
+        "elev_mean": "198.1",
+        "slope_mean": "11.61235",
+        "area_gages2": "267.18",
+        "area_geospa_fabric": "267.17"
+      }
+    },
+    {
+      "site": "01644000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01644000",
+        "gauge_lat": "39.01955",
+        "gauge_lon": "-77.57749",
+        "elev_mean": "187.25",
+        "slope_mean": "23.95326",
+        "area_gages2": "859.17",
+        "area_geospa_fabric": "859.58"
+      }
+    },
+    {
+      "site": "01664000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "01664000",
+        "gauge_lat": "38.53068",
+        "gauge_lon": "-77.8136",
+        "elev_mean": "216.1",
+        "slope_mean": "30.32647",
+        "area_gages2": "1605.1",
+        "area_geospa_fabric": "1604.64"
+      }
+    },
+    {
+      "site": "02027000",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "02027000",
+        "gauge_lat": "37.71542",
+        "gauge_lon": "-78.98169",
+        "elev_mean": "387.44",
+        "slope_mean": "57.5512",
+        "area_gages2": "240.77",
+        "area_geospa_fabric": "241.31"
+      }
+    },
+    {
+      "site": "02027500",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "02027500",
+        "gauge_lat": "37.70236",
+        "gauge_lon": "-79.02752",
+        "elev_mean": "350.53",
+        "slope_mean": "52.51564",
+        "area_gages2": "123.34",
+        "area_geospa_fabric": "127.87"
+      }
+    },
+    {
+      "site": "02028500",
+      "huc": "02",
+      "topography": {
+        "gauge_id": "02028500",
+        "gauge_lat": "37.86959",
+        "gauge_lon": "-78.82335",
+        "elev_mean": "377.48",
+        "slope_mean": "66.86826",
+        "area_gages2": "245.45",
+        "area_geospa_fabric": "246.19"
+      }
+    },
+    {
+      "site": "02070000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02070000",
+        "gauge_lat": "36.56819",
+        "gauge_lon": "-79.98726",
+        "elev_mean": "308.66",
+        "slope_mean": "12.22606",
+        "area_gages2": "270.61",
+        "area_geospa_fabric": "279.27"
+      }
+    },
+    {
+      "site": "02074500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02074500",
+        "gauge_lat": "36.61958",
+        "gauge_lon": "-79.50419",
+        "elev_mean": "223.3",
+        "slope_mean": "10.70863",
+        "area_gages2": "288.53",
+        "area_geospa_fabric": "288.79"
+      }
+    },
+    {
+      "site": "02111180",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02111180",
+        "gauge_lat": "36.07139",
+        "gauge_lon": "-81.40306",
+        "elev_mean": "551.06",
+        "slope_mean": "56.42993",
+        "area_gages2": "131.47",
+        "area_geospa_fabric": "130.87"
+      }
+    },
+    {
+      "site": "02111500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02111500",
+        "gauge_lat": "36.175",
+        "gauge_lon": "-81.16889",
+        "elev_mean": "454.02",
+        "slope_mean": "35.95807",
+        "area_gages2": "233.66",
+        "area_geospa_fabric": "233.35"
+      }
+    },
+    {
+      "site": "02112120",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02112120",
+        "gauge_lat": "36.25028",
+        "gauge_lon": "-81.04444",
+        "elev_mean": "460.03",
+        "slope_mean": "35.93547",
+        "area_gages2": "322.27",
+        "area_geospa_fabric": "329.79"
+      }
+    },
+    {
+      "site": "02112360",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02112360",
+        "gauge_lat": "36.31139",
+        "gauge_lon": "-80.80722",
+        "elev_mean": "405.86",
+        "slope_mean": "23.71832",
+        "area_gages2": "205.3",
+        "area_geospa_fabric": "206.82"
+      }
+    },
+    {
+      "site": "02118500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02118500",
+        "gauge_lat": "36.00056",
+        "gauge_lon": "-80.74556",
+        "elev_mean": "336.82",
+        "slope_mean": "18.17467",
+        "area_gages2": "400.53",
+        "area_geospa_fabric": "400.53"
+      }
+    },
+    {
+      "site": "02128000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02128000",
+        "gauge_lat": "35.38722",
+        "gauge_lon": "-79.83139",
+        "elev_mean": "195.23",
+        "slope_mean": "8.97028",
+        "area_gages2": "273.48",
+        "area_geospa_fabric": "271.99"
+      }
+    },
+    {
+      "site": "02140991",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02140991",
+        "gauge_lat": "35.83361",
+        "gauge_lon": "-81.71194",
+        "elev_mean": "529.42",
+        "slope_mean": "43.76522",
+        "area_gages2": "521.99",
+        "area_geospa_fabric": "522.11"
+      }
+    },
+    {
+      "site": "02143000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02143000",
+        "gauge_lat": "35.68444",
+        "gauge_lon": "-81.40333",
+        "elev_mean": "399.35",
+        "slope_mean": "27.07084",
+        "area_gages2": "216.67",
+        "area_geospa_fabric": "222.1"
+      }
+    },
+    {
+      "site": "02149000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02149000",
+        "gauge_lat": "35.42345",
+        "gauge_lon": "-82.1115",
+        "elev_mean": "403.91",
+        "slope_mean": "39.54624",
+        "area_gages2": "203.85",
+        "area_geospa_fabric": "203.73"
+      }
+    },
+    {
+      "site": "02152100",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02152100",
+        "gauge_lat": "35.49306",
+        "gauge_lon": "-81.68222",
+        "elev_mean": "414.31",
+        "slope_mean": "40.11642",
+        "area_gages2": "154.99",
+        "area_geospa_fabric": "156.68"
+      }
+    },
+    {
+      "site": "02177000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02177000",
+        "gauge_lat": "34.81398",
+        "gauge_lon": "-83.30599",
+        "elev_mean": "705.59",
+        "slope_mean": "47.86459",
+        "area_gages2": "526.77",
+        "area_geospa_fabric": "527.23"
+      }
+    },
+    {
+      "site": "02215100",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02215100",
+        "gauge_lat": "32.23944",
+        "gauge_lon": "-83.50167",
+        "elev_mean": "113.08",
+        "slope_mean": "4.53352",
+        "area_gages2": "420.29",
+        "area_geospa_fabric": "425.51"
+      }
+    },
+    {
+      "site": "02216180",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02216180",
+        "gauge_lat": "31.99139",
+        "gauge_lon": "-82.92194",
+        "elev_mean": "83.53",
+        "slope_mean": "5.30253",
+        "area_gages2": "129.11",
+        "area_geospa_fabric": "128.08"
+      }
+    },
+    {
+      "site": "02324400",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02324400",
+        "gauge_lat": "30.09827",
+        "gauge_lon": "-83.47181",
+        "elev_mean": "31.14",
+        "slope_mean": "0.92155",
+        "area_gages2": "176.27",
+        "area_geospa_fabric": "210.24"
+      }
+    },
+    {
+      "site": "02342933",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02342933",
+        "gauge_lat": "32.01766",
+        "gauge_lon": "-85.29577",
+        "elev_mean": "127.7",
+        "slope_mean": "7.99022",
+        "area_gages2": "290.1",
+        "area_geospa_fabric": "290.04"
+      }
+    },
+    {
+      "site": "02349900",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02349900",
+        "gauge_lat": "32.19556",
+        "gauge_lon": "-83.90222",
+        "elev_mean": "116.19",
+        "slope_mean": "3.41104",
+        "area_gages2": "122.87",
+        "area_geospa_fabric": "124.29"
+      }
+    },
+    {
+      "site": "02350900",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02350900",
+        "gauge_lat": "31.76444",
+        "gauge_lon": "-84.25333",
+        "elev_mean": "139.77",
+        "slope_mean": "6.74759",
+        "area_gages2": "1365.12",
+        "area_geospa_fabric": "1365.59"
+      }
+    },
+    {
+      "site": "02361000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02361000",
+        "gauge_lat": "31.34295",
+        "gauge_lon": "-85.61049",
+        "elev_mean": "117.14",
+        "slope_mean": "8.27039",
+        "area_gages2": "1781.61",
+        "area_geospa_fabric": "1779.3"
+      }
+    },
+    {
+      "site": "02363000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02363000",
+        "gauge_lat": "31.59489",
+        "gauge_lon": "-85.783",
+        "elev_mean": "135.39",
+        "slope_mean": "7.57689",
+        "area_gages2": "1292.51",
+        "area_geospa_fabric": "1292.62"
+      }
+    },
+    {
+      "site": "02369800",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02369800",
+        "gauge_lat": "31.02768",
+        "gauge_lon": "-86.70996",
+        "elev_mean": "72.29",
+        "slope_mean": "4.2203",
+        "area_gages2": "227.51",
+        "area_geospa_fabric": "231.14"
+      }
+    },
+    {
+      "site": "02371500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02371500",
+        "gauge_lat": "31.5735",
+        "gauge_lon": "-86.25162",
+        "elev_mean": "125.86",
+        "slope_mean": "7.42604",
+        "area_gages2": "1292.79",
+        "area_geospa_fabric": "1257.42"
+      }
+    },
+    {
+      "site": "02374500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02374500",
+        "gauge_lat": "31.4185",
+        "gauge_lon": "-86.98664",
+        "elev_mean": "109.86",
+        "slope_mean": "7.40892",
+        "area_gages2": "445.72",
+        "area_geospa_fabric": "458.23"
+      }
+    },
+    {
+      "site": "02408540",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02408540",
+        "gauge_lat": "32.91679",
+        "gauge_lon": "-86.27025",
+        "elev_mean": "242.26",
+        "slope_mean": "15.57552",
+        "area_gages2": "682.41",
+        "area_geospa_fabric": "683.86"
+      }
+    },
+    {
+      "site": "02422500",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02422500",
+        "gauge_lat": "32.58291",
+        "gauge_lon": "-86.9036",
+        "elev_mean": "144.84",
+        "slope_mean": "11.05647",
+        "area_gages2": "527.55",
+        "area_geospa_fabric": "599.95"
+      }
+    },
+    {
+      "site": "02427250",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02427250",
+        "gauge_lat": "31.99626",
+        "gauge_lon": "-87.06832",
+        "elev_mean": "102.61",
+        "slope_mean": "6.93052",
+        "area_gages2": "675.24",
+        "area_geospa_fabric": "680.64"
+      }
+    },
+    {
+      "site": "02464000",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02464000",
+        "gauge_lat": "33.47928",
+        "gauge_lon": "-87.59723",
+        "elev_mean": "143.69",
+        "slope_mean": "9.66599",
+        "area_gages2": "578.94",
+        "area_geospa_fabric": "581.79"
+      }
+    },
+    {
+      "site": "02464360",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02464360",
+        "gauge_lat": "33.42484",
+        "gauge_lon": "-87.64251",
+        "elev_mean": "114.12",
+        "slope_mean": "8.63619",
+        "area_gages2": "148.62",
+        "area_geospa_fabric": "148.99"
+      }
+    },
+    {
+      "site": "02479155",
+      "huc": "03",
+      "topography": {
+        "gauge_id": "02479155",
+        "gauge_lat": "31.02528",
+        "gauge_lon": "-89.01667",
+        "elev_mean": "70.21",
+        "slope_mean": "6.65609",
+        "area_gages2": "137.28",
+        "area_geospa_fabric": "138.17"
+      }
+    },
+    {
+      "site": "06803510",
+      "huc": "10",
+      "topography": {
+        "gauge_id": "06803510",
+        "gauge_lat": "40.89311",
+        "gauge_lon": "-96.68155",
+        "elev_mean": "373.26",
+        "slope_mean": "8.11686",
+        "area_gages2": "113.28",
+        "area_geospa_fabric": "118.28"
+      }
+    },
+    {
+      "site": "06876700",
+      "huc": "10",
+      "topography": {
+        "gauge_id": "06876700",
+        "gauge_lat": "39.13907",
+        "gauge_lon": "-97.83696",
+        "elev_mean": "448.53",
+        "slope_mean": "8.37527",
+        "area_gages2": "1056.44",
+        "area_geospa_fabric": "1054.05"
+      }
+    },
+    {
+      "site": "06892000",
+      "huc": "10",
+      "topography": {
+        "gauge_id": "06892000",
+        "gauge_lat": "39.11633",
+        "gauge_lon": "-95.01088",
+        "elev_mean": "304.55",
+        "slope_mean": "9.14485",
+        "area_gages2": "1092.72",
+        "area_geospa_fabric": "1091.6"
+      }
+    },
+    {
+      "site": "06910800",
+      "huc": "10",
+      "topography": {
+        "gauge_id": "06910800",
+        "gauge_lat": "38.56701",
+        "gauge_lon": "-95.96163",
+        "elev_mean": "376.84",
+        "slope_mean": "6.45264",
+        "area_gages2": "444.6",
+        "area_geospa_fabric": "444.58"
+      }
+    },
+    {
+      "site": "12035000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12035000",
+        "gauge_lat": "47.00065",
+        "gauge_lon": "-123.49488",
+        "elev_mean": "149.3",
+        "slope_mean": "29.3479",
+        "area_gages2": "769.9",
+        "area_geospa_fabric": "768.98"
+      }
+    },
+    {
+      "site": "12056500",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12056500",
+        "gauge_lat": "47.51426",
+        "gauge_lon": "-123.32989",
+        "elev_mean": "775.17",
+        "slope_mean": "160.23749",
+        "area_gages2": "146.97",
+        "area_geospa_fabric": "147.55"
+      }
+    },
+    {
+      "site": "12092000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12092000",
+        "gauge_lat": "46.90372",
+        "gauge_lon": "-122.03511",
+        "elev_mean": "1330.94",
+        "slope_mean": "172.20201",
+        "area_gages2": "240.88",
+        "area_geospa_fabric": "241.13"
+      }
+    },
+    {
+      "site": "12095000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12095000",
+        "gauge_lat": "47.13955",
+        "gauge_lon": "-122.09261",
+        "elev_mean": "757.39",
+        "slope_mean": "103.55868",
+        "area_gages2": "205.84",
+        "area_geospa_fabric": "233.35"
+      }
+    },
+    {
+      "site": "12115000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12115000",
+        "gauge_lat": "47.37011",
+        "gauge_lon": "-121.6251",
+        "elev_mean": "900.07",
+        "slope_mean": "130.41888",
+        "area_gages2": "102.8",
+        "area_geospa_fabric": "111.01"
+      }
+    },
+    {
+      "site": "12141300",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12141300",
+        "gauge_lat": "47.48594",
+        "gauge_lon": "-121.64788",
+        "elev_mean": "1068.4",
+        "slope_mean": "165.09819",
+        "area_gages2": "401.51",
+        "area_geospa_fabric": "404.08"
+      }
+    },
+    {
+      "site": "12186000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12186000",
+        "gauge_lat": "48.16872",
+        "gauge_lon": "-121.47067",
+        "elev_mean": "1226.29",
+        "slope_mean": "172.55716",
+        "area_gages2": "398.44",
+        "area_geospa_fabric": "398.63"
+      }
+    },
+    {
+      "site": "12414500",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12414500",
+        "gauge_lat": "47.27464",
+        "gauge_lon": "-116.18905",
+        "elev_mean": "1381.41",
+        "slope_mean": "104.37793",
+        "area_gages2": "2678.97",
+        "area_geospa_fabric": "2660.37"
+      }
+    },
+    {
+      "site": "12488500",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "12488500",
+        "gauge_lat": "46.97762",
+        "gauge_lon": "-121.1687",
+        "elev_mean": "1452.54",
+        "slope_mean": "143.91948",
+        "area_gages2": "205.17",
+        "area_geospa_fabric": "206.11"
+      }
+    },
+    {
+      "site": "13337000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "13337000",
+        "gauge_lat": "46.15083",
+        "gauge_lon": "-115.58722",
+        "elev_mean": "1548.18",
+        "slope_mean": "120.82851",
+        "area_gages2": "3053.42",
+        "area_geospa_fabric": "3052.66"
+      }
+    },
+    {
+      "site": "13340600",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "13340600",
+        "gauge_lat": "46.84047",
+        "gauge_lon": "-115.6207",
+        "elev_mean": "1417.79",
+        "slope_mean": "109.15233",
+        "area_gages2": "3354.62",
+        "area_geospa_fabric": "3354.61"
+      }
+    },
+    {
+      "site": "14137000",
+      "huc": "17",
+      "topography": {
+        "gauge_id": "14137000",
+        "gauge_lat": "45.39956",
+        "gauge_lon": "-122.13731",
+        "elev_mean": "1054.8",
+        "slope_mean": "110.72043",
+        "area_gages2": "674.24",
+        "area_geospa_fabric": "676.44"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": "background_risk_public_input_contract_v1",
+  "contract": {
+    "units": "mm/day",
+    "leads": [
+      1,
+      7
+    ],
+    "context_length": 128,
+    "historical_cutoff_days": 2,
+    "observation_delay_days": 2
+  },
+  "calendars": {
+    "selection": {
+      "issue_start": "2008-01-02",
+      "issue_stop": "2009-01-01",
+      "observation_start": "2007-01-01"
+    },
+    "development": {
+      "issue_start": "2009-01-02",
+      "issue_stop": "2015-01-01",
+      "observation_start": "2008-01-01"
+    }
+  }
+}

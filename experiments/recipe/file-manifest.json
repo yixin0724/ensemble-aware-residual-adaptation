@@ -1,0 +1,3356 @@
+{
+  "format": "background_risk_public_data_recipe_v1",
+  "sites": [
+    "01440400",
+    "01532000",
+    "01547700",
+    "01550000",
+    "01552000",
+    "01596500",
+    "01632000",
+    "01632900",
+    "01639500",
+    "01644000",
+    "01664000",
+    "02027000",
+    "02027500",
+    "02028500",
+    "02070000",
+    "02074500",
+    "02111180",
+    "02111500",
+    "02112120",
+    "02112360",
+    "02118500",
+    "02128000",
+    "02140991",
+    "02143000",
+    "02149000",
+    "02152100",
+    "02177000",
+    "02215100",
+    "02216180",
+    "02324400",
+    "02342933",
+    "02349900",
+    "02350900",
+    "02361000",
+    "02363000",
+    "02369800",
+    "02371500",
+    "02374500",
+    "02408540",
+    "02422500",
+    "02427250",
+    "02464000",
+    "02464360",
+    "02479155",
+    "06803510",
+    "06876700",
+    "06892000",
+    "06910800",
+    "12035000",
+    "12056500",
+    "12092000",
+    "12095000",
+    "12115000",
+    "12141300",
+    "12186000",
+    "12414500",
+    "12488500",
+    "13337000",
+    "13340600",
+    "14137000"
+  ],
+  "by_huc": {
+    "02": 14,
+    "03": 30,
+    "10": 4,
+    "17": 12
+  },
+  "files": [
+    {
+      "path": "camels/01440400_streamflow_qc.txt",
+      "bytes": 397128,
+      "sha256": "143b67e994c42a2eb4dc07f808e67e3c685c9a2339115062729880234d4bd241",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01440400_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3742222862,
+        "compressed": 59110,
+        "size": 397128,
+        "offset": 25294822
+      },
+      "suggested_range": {
+        "start": 25294822,
+        "end_inclusive": 25358027,
+        "response_bytes": 63206,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01440400_lump_cida_forcing_leap.txt",
+      "bytes": 754414,
+      "sha256": "637a50e7111323d41262beb800cf104038b38a68806761c4aed418965336197e",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01440400_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2538549645,
+        "compressed": 223008,
+        "size": 754414,
+        "offset": 3236690844
+      },
+      "suggested_range": {
+        "start": 3236690844,
+        "end_inclusive": 3236917947,
+        "response_bytes": 227104,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01532000_streamflow_qc.txt",
+      "bytes": 399418,
+      "sha256": "8e3be0e8f06b603fb4701bb157856b0f3a6ff16bacb639d05b217c878e783a9b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01532000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1180985816,
+        "compressed": 62344,
+        "size": 399418,
+        "offset": 27646129
+      },
+      "suggested_range": {
+        "start": 27646129,
+        "end_inclusive": 27712568,
+        "response_bytes": 66440,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01532000_lump_cida_forcing_leap.txt",
+      "bytes": 754027,
+      "sha256": "98d09e7c60dfb2cb0752d7236867bbf5ed355e6132b5375f94a641aa8708c300",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01532000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2384643946,
+        "compressed": 223443,
+        "size": 754027,
+        "offset": 3247509934
+      },
+      "suggested_range": {
+        "start": 3247509934,
+        "end_inclusive": 3247737472,
+        "response_bytes": 227539,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01547700_streamflow_qc.txt",
+      "bytes": 396596,
+      "sha256": "91f9ac3f114d679f0250b9be2794aed31a83030779462f9ef5b19c87661f8b96",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01547700_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3843525376,
+        "compressed": 58339,
+        "size": 396596,
+        "offset": 26772877
+      },
+      "suggested_range": {
+        "start": 26772877,
+        "end_inclusive": 26835311,
+        "response_bytes": 62435,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01547700_lump_cida_forcing_leap.txt",
+      "bytes": 753958,
+      "sha256": "050eb5a68f27a3468276d19d37f0f4dc2ecd875e96b97693832781a19b614907",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01547700_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1340257130,
+        "compressed": 220978,
+        "size": 753958,
+        "offset": 3232974549
+      },
+      "suggested_range": {
+        "start": 3232974549,
+        "end_inclusive": 3233199622,
+        "response_bytes": 225074,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01550000_streamflow_qc.txt",
+      "bytes": 398666,
+      "sha256": "155a9a5210b69eab19db614a2be8320c819f5213e231267595f5c2adc4e5c9e5",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01550000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2210162620,
+        "compressed": 62405,
+        "size": 398666,
+        "offset": 26593581
+      },
+      "suggested_range": {
+        "start": 26593581,
+        "end_inclusive": 26660081,
+        "response_bytes": 66501,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01550000_lump_cida_forcing_leap.txt",
+      "bytes": 754075,
+      "sha256": "09346248bd0f2561fbce2e63d793ad621e88299c4348fb826eaceb44959e5d59",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01550000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2371710608,
+        "compressed": 224673,
+        "size": 754075,
+        "offset": 3234262236
+      },
+      "suggested_range": {
+        "start": 3234262236,
+        "end_inclusive": 3234491004,
+        "response_bytes": 228769,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01552000_streamflow_qc.txt",
+      "bytes": 398772,
+      "sha256": "d9f7c8cf4445e96b4f0592d0d283468787b93ccc4e57ebccc2886e2619a449d0",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01552000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3397479263,
+        "compressed": 64993,
+        "size": 398772,
+        "offset": 28574224
+      },
+      "suggested_range": {
+        "start": 28574224,
+        "end_inclusive": 28643312,
+        "response_bytes": 69089,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01552000_lump_cida_forcing_leap.txt",
+      "bytes": 754154,
+      "sha256": "838ec9cf64edfd952d8203f8f2fe8f89ef37798adc5f9a92bf51dd7b9a1ed5d5",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01552000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3823897643,
+        "compressed": 226132,
+        "size": 754154,
+        "offset": 3233634701
+      },
+      "suggested_range": {
+        "start": 3233634701,
+        "end_inclusive": 3233864928,
+        "response_bytes": 230228,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01596500_streamflow_qc.txt",
+      "bytes": 399018,
+      "sha256": "694d87a5ae30e839d0ac95f75a6fe777aa023454c9e8f7c0dfe91a2ba7e2f4f1",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01596500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2408408090,
+        "compressed": 59704,
+        "size": 399018,
+        "offset": 25175335
+      },
+      "suggested_range": {
+        "start": 25175335,
+        "end_inclusive": 25239134,
+        "response_bytes": 63800,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01596500_lump_cida_forcing_leap.txt",
+      "bytes": 754470,
+      "sha256": "9b27d4ca995efde2bdcdd64c0d9fbde97614afb73788a1c04ce9880ecb14b9e2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01596500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 4161986409,
+        "compressed": 221823,
+        "size": 754470,
+        "offset": 3232752578
+      },
+      "suggested_range": {
+        "start": 3232752578,
+        "end_inclusive": 3232978496,
+        "response_bytes": 225919,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01632000_streamflow_qc.txt",
+      "bytes": 397986,
+      "sha256": "2e796af8f6e16581d80df06666e04433209aed887b5eccecc3b1a63c1538dcc6",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01632000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1446522124,
+        "compressed": 60842,
+        "size": 397986,
+        "offset": 27755523
+      },
+      "suggested_range": {
+        "start": 27755523,
+        "end_inclusive": 27820460,
+        "response_bytes": 64938,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01632000_lump_cida_forcing_leap.txt",
+      "bytes": 754492,
+      "sha256": "dea85d3fdf01a57df5bdbb1dc90d100516b44c2597d79320d050a5fadbbb1a87",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01632000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1847041080,
+        "compressed": 223314,
+        "size": 754492,
+        "offset": 3238868639
+      },
+      "suggested_range": {
+        "start": 3238868639,
+        "end_inclusive": 3239096048,
+        "response_bytes": 227410,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01632900_streamflow_qc.txt",
+      "bytes": 397420,
+      "sha256": "17f809d418aa6cb4c15b6ef32af7d7bfb19f108b530a123bc3601e5f14f47063",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01632900_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 322861434,
+        "compressed": 54623,
+        "size": 397420,
+        "offset": 27182562
+      },
+      "suggested_range": {
+        "start": 27182562,
+        "end_inclusive": 27241280,
+        "response_bytes": 58719,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01632900_lump_cida_forcing_leap.txt",
+      "bytes": 754883,
+      "sha256": "27f6694f2b23ecb7fe76ac9fed29f003da65fc44a6141ce0bb291f8a6ce38b21",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01632900_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1519074508,
+        "compressed": 222549,
+        "size": 754883,
+        "offset": 3237121720
+      },
+      "suggested_range": {
+        "start": 3237121720,
+        "end_inclusive": 3237348364,
+        "response_bytes": 226645,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01639500_streamflow_qc.txt",
+      "bytes": 397556,
+      "sha256": "2d96576ac24c3dec79bc10a520b19c8012bf861bb2ab1284866c549b5616c156",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01639500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3316954784,
+        "compressed": 57800,
+        "size": 397556,
+        "offset": 26369841
+      },
+      "suggested_range": {
+        "start": 26369841,
+        "end_inclusive": 26431736,
+        "response_bytes": 61896,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01639500_lump_cida_forcing_leap.txt",
+      "bytes": 755044,
+      "sha256": "3544fda098854652b456369e359abc4be6ec6c74be95955a0182b222a44197d0",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01639500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 472445673,
+        "compressed": 219408,
+        "size": 755044,
+        "offset": 3240138774
+      },
+      "suggested_range": {
+        "start": 3240138774,
+        "end_inclusive": 3240362277,
+        "response_bytes": 223504,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01644000_streamflow_qc.txt",
+      "bytes": 397842,
+      "sha256": "2ee1e28a56ad752f9fe5e904e5ff9bedefb588af96013c3496e4320be2d1be9b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01644000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1766279892,
+        "compressed": 63047,
+        "size": 397842,
+        "offset": 28163434
+      },
+      "suggested_range": {
+        "start": 28163434,
+        "end_inclusive": 28230576,
+        "response_bytes": 67143,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01644000_lump_cida_forcing_leap.txt",
+      "bytes": 755237,
+      "sha256": "2ea2cbc26a5551249b6346a6854d0d16056e9dd63cc3fcc29eef44fc5ada2697",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01644000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2367127845,
+        "compressed": 222995,
+        "size": 755237,
+        "offset": 3235841744
+      },
+      "suggested_range": {
+        "start": 3235841744,
+        "end_inclusive": 3236068834,
+        "response_bytes": 227091,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01664000_streamflow_qc.txt",
+      "bytes": 396982,
+      "sha256": "e40757eb478901bbe0babc7a0d973902cab9b3c53b57a7b71943fea45fb4509b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/01664000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3175673224,
+        "compressed": 64888,
+        "size": 396982,
+        "offset": 24645403
+      },
+      "suggested_range": {
+        "start": 24645403,
+        "end_inclusive": 24714386,
+        "response_bytes": 68984,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/01664000_lump_cida_forcing_leap.txt",
+      "bytes": 755336,
+      "sha256": "985783f6daecee820e4d8ff722ce50be33fe24a5999f86dfd3054100225b1fc5",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/01664000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2478616357,
+        "compressed": 223793,
+        "size": 755336,
+        "offset": 3247075060
+      },
+      "suggested_range": {
+        "start": 3247075060,
+        "end_inclusive": 3247302948,
+        "response_bytes": 227889,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02027000_streamflow_qc.txt",
+      "bytes": 398384,
+      "sha256": "0cb5c7727599fe0256304c9ead6e3cb57670d44623e4ec32ca1f8d8dc09568a4",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/02027000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1465368746,
+        "compressed": 59726,
+        "size": 398384,
+        "offset": 27296066
+      },
+      "suggested_range": {
+        "start": 27296066,
+        "end_inclusive": 27359887,
+        "response_bytes": 63822,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02027000_lump_cida_forcing_leap.txt",
+      "bytes": 755423,
+      "sha256": "912742c84ebc2c46805ddc4cd2c89380875f7a5659819768b9e50ac8d6ccd7b2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/02027000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3722232352,
+        "compressed": 220836,
+        "size": 755423,
+        "offset": 3248844425
+      },
+      "suggested_range": {
+        "start": 3248844425,
+        "end_inclusive": 3249069356,
+        "response_bytes": 224932,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02027500_streamflow_qc.txt",
+      "bytes": 397678,
+      "sha256": "681798c02c0528c88dafd9f81af76f1429039fd54469cf2645fc43dcab4d2941",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/02027500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3480328108,
+        "compressed": 58691,
+        "size": 397678,
+        "offset": 24887700
+      },
+      "suggested_range": {
+        "start": 24887700,
+        "end_inclusive": 24950486,
+        "response_bytes": 62787,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02027500_lump_cida_forcing_leap.txt",
+      "bytes": 755341,
+      "sha256": "48b143a6a7d56cede4f0074cd33ac875d23da633d7950850f93e33aaf678aa66",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/02027500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2032964117,
+        "compressed": 220271,
+        "size": 755341,
+        "offset": 3244467133
+      },
+      "suggested_range": {
+        "start": 3244467133,
+        "end_inclusive": 3244691499,
+        "response_bytes": 224367,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02028500_streamflow_qc.txt",
+      "bytes": 397272,
+      "sha256": "b879be199d5418aed4d157561029d1530e5fa65af03f3028ec6f6842ae0ad44f",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/02/02028500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1674351444,
+        "compressed": 58718,
+        "size": 397272,
+        "offset": 25593826
+      },
+      "suggested_range": {
+        "start": 25593826,
+        "end_inclusive": 25656639,
+        "response_bytes": 62814,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02028500_lump_cida_forcing_leap.txt",
+      "bytes": 755567,
+      "sha256": "9b68d08df8ac0a70cf688fa608cfdc9b7d9cdef599d156df33b9d450066aab96",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/02/02028500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3932090373,
+        "compressed": 220604,
+        "size": 755567,
+        "offset": 3248401345
+      },
+      "suggested_range": {
+        "start": 3248401345,
+        "end_inclusive": 3248626044,
+        "response_bytes": 224700,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02070000_streamflow_qc.txt",
+      "bytes": 397014,
+      "sha256": "37aff6055c4ed617e7dd75b4c97fd59152330e176bc4c5c5d4f302a52c01ebb0",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02070000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1949406782,
+        "compressed": 56256,
+        "size": 397014,
+        "offset": 14981811
+      },
+      "suggested_range": {
+        "start": 14981811,
+        "end_inclusive": 15042162,
+        "response_bytes": 60352,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02070000_lump_cida_forcing_leap.txt",
+      "bytes": 756062,
+      "sha256": "3b37be380d22bb94358c5fea9b6dcadc65cc92f2d03820ee83e0cc275f9a7c20",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02070000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 144594786,
+        "compressed": 218238,
+        "size": 756062,
+        "offset": 3205469045
+      },
+      "suggested_range": {
+        "start": 3205469045,
+        "end_inclusive": 3205691378,
+        "response_bytes": 222334,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02074500_streamflow_qc.txt",
+      "bytes": 397282,
+      "sha256": "61fe0963dbb31a6be667420c1e5b38d7f043f62d9b5154ed4095e370d558ef0a",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02074500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1720952820,
+        "compressed": 55741,
+        "size": 397282,
+        "offset": 12734162
+      },
+      "suggested_range": {
+        "start": 12734162,
+        "end_inclusive": 12793998,
+        "response_bytes": 59837,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02074500_lump_cida_forcing_leap.txt",
+      "bytes": 756177,
+      "sha256": "43d56046afe35d9d416a34f9ef497b8ec895a3f082d156941b98a91db8243566",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02074500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2781405927,
+        "compressed": 215846,
+        "size": 756177,
+        "offset": 3195746483
+      },
+      "suggested_range": {
+        "start": 3195746483,
+        "end_inclusive": 3195966424,
+        "response_bytes": 219942,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02111180_streamflow_qc.txt",
+      "bytes": 397394,
+      "sha256": "5045b83023a36284596b8729e6f36aab945079e02dadc72a7e2a39414cb09a0a",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02111180_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1840460877,
+        "compressed": 55616,
+        "size": 397394,
+        "offset": 15676854
+      },
+      "suggested_range": {
+        "start": 15676854,
+        "end_inclusive": 15736565,
+        "response_bytes": 59712,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02111180_lump_cida_forcing_leap.txt",
+      "bytes": 755783,
+      "sha256": "cf7c74834139f363d1e03a6ba543af7cee214398deac7d128438a4e098cc3994",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02111180_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3276949890,
+        "compressed": 222197,
+        "size": 755783,
+        "offset": 3200571456
+      },
+      "suggested_range": {
+        "start": 3200571456,
+        "end_inclusive": 3200797748,
+        "response_bytes": 226293,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02111500_streamflow_qc.txt",
+      "bytes": 397538,
+      "sha256": "53db585a74ffcc4bf58be4fc81bd34b8de9718484b2ec976fadd78af56ec6728",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02111500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3368470404,
+        "compressed": 56474,
+        "size": 397538,
+        "offset": 12331383
+      },
+      "suggested_range": {
+        "start": 12331383,
+        "end_inclusive": 12391952,
+        "response_bytes": 60570,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02111500_lump_cida_forcing_leap.txt",
+      "bytes": 755619,
+      "sha256": "1dd37120c1bd2b78e4c90c98beaeccc340a1c44da8c5f71715dea02e6b501a87",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02111500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2721690617,
+        "compressed": 221603,
+        "size": 755619,
+        "offset": 3193552066
+      },
+      "suggested_range": {
+        "start": 3193552066,
+        "end_inclusive": 3193777764,
+        "response_bytes": 225699,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02112120_streamflow_qc.txt",
+      "bytes": 394717,
+      "sha256": "b75372fb32df2a4bf3e5a3d32656a01da546717cdddfced6f7baad39783309b8",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02112120_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 4071745640,
+        "compressed": 58067,
+        "size": 394717,
+        "offset": 15501782
+      },
+      "suggested_range": {
+        "start": 15501782,
+        "end_inclusive": 15563944,
+        "response_bytes": 62163,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02112120_lump_cida_forcing_leap.txt",
+      "bytes": 755661,
+      "sha256": "4d0fbea541de931af95a390a2441a6a3f25ff972bc771fbea47a37d89246279e",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02112120_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3403613701,
+        "compressed": 221917,
+        "size": 755661,
+        "offset": 3200793801
+      },
+      "suggested_range": {
+        "start": 3200793801,
+        "end_inclusive": 3201019813,
+        "response_bytes": 226013,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02112360_streamflow_qc.txt",
+      "bytes": 394080,
+      "sha256": "b67dc077d73e9b1b24f3848d3a15fbc8624deb11e908eebf427a859d68c43472",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02112360_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 243323076,
+        "compressed": 56027,
+        "size": 394080,
+        "offset": 17319836
+      },
+      "suggested_range": {
+        "start": 17319836,
+        "end_inclusive": 17379958,
+        "response_bytes": 60123,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02112360_lump_cida_forcing_leap.txt",
+      "bytes": 755678,
+      "sha256": "c6abf7d79170830a3322bd6165ccdf8464bb6ebb7ad24567af8b7d862004446f",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02112360_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2960156000,
+        "compressed": 220782,
+        "size": 755678,
+        "offset": 3203140745
+      },
+      "suggested_range": {
+        "start": 3203140745,
+        "end_inclusive": 3203365622,
+        "response_bytes": 224878,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02118500_streamflow_qc.txt",
+      "bytes": 397138,
+      "sha256": "14eb72c88d80b56563f75d45ed71c03a84c909eb232670ffc42faeac43b40828",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02118500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 203656780,
+        "compressed": 58731,
+        "size": 397138,
+        "offset": 17086714
+      },
+      "suggested_range": {
+        "start": 17086714,
+        "end_inclusive": 17149540,
+        "response_bytes": 62827,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02118500_lump_cida_forcing_leap.txt",
+      "bytes": 756559,
+      "sha256": "a473d314144fe2d71534130c93d73555609cd860223116a3e8c6cd6ffe8c47a2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02118500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1711118531,
+        "compressed": 221124,
+        "size": 756559,
+        "offset": 3191881134
+      },
+      "suggested_range": {
+        "start": 3191881134,
+        "end_inclusive": 3192106353,
+        "response_bytes": 225220,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02128000_streamflow_qc.txt",
+      "bytes": 396554,
+      "sha256": "7e28c204f1c538935e4b9cd799fcf67949392074e6d24050dc337211e34bc2ab",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02128000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1496590531,
+        "compressed": 58749,
+        "size": 396554,
+        "offset": 16254865
+      },
+      "suggested_range": {
+        "start": 16254865,
+        "end_inclusive": 16317709,
+        "response_bytes": 62845,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02128000_lump_cida_forcing_leap.txt",
+      "bytes": 757626,
+      "sha256": "9f4e4553f8270c3a0803c133dbb38409f3480392120f913bd13592f79527ed9d",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02128000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 391078855,
+        "compressed": 211463,
+        "size": 757626,
+        "offset": 3194871876
+      },
+      "suggested_range": {
+        "start": 3194871876,
+        "end_inclusive": 3195087434,
+        "response_bytes": 215559,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02140991_streamflow_qc.txt",
+      "bytes": 336677,
+      "sha256": "278c96ca19b692778f5559a3d1e54d769999be9ff17634af758499562b29a4ba",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02140991_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 928763639,
+        "compressed": 52750,
+        "size": 336677,
+        "offset": 14696891
+      },
+      "suggested_range": {
+        "start": 14696891,
+        "end_inclusive": 14753736,
+        "response_bytes": 56846,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02140991_lump_cida_forcing_leap.txt",
+      "bytes": 756030,
+      "sha256": "9ff9ee1302fd8aefdfd9b658f4237f835c2a389ab933e45f0af1a179d8ea8448",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02140991_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 673857448,
+        "compressed": 223626,
+        "size": 756030,
+        "offset": 3189533456
+      },
+      "suggested_range": {
+        "start": 3189533456,
+        "end_inclusive": 3189761177,
+        "response_bytes": 227722,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02143000_streamflow_qc.txt",
+      "bytes": 396826,
+      "sha256": "652b19df1b3a10910d61e0c9246ca51fd8949b39793cbff0f245574bbaf55b20",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02143000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1029727114,
+        "compressed": 57126,
+        "size": 396826,
+        "offset": 15316184
+      },
+      "suggested_range": {
+        "start": 15316184,
+        "end_inclusive": 15377405,
+        "response_bytes": 61222,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02143000_lump_cida_forcing_leap.txt",
+      "bytes": 756984,
+      "sha256": "84da7a7de219fa662168628c8c80a560ea0da6a750d4972d85232599614c9ea6",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02143000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 236561136,
+        "compressed": 220231,
+        "size": 756984,
+        "offset": 3193993173
+      },
+      "suggested_range": {
+        "start": 3193993173,
+        "end_inclusive": 3194217499,
+        "response_bytes": 224327,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02149000_streamflow_qc.txt",
+      "bytes": 396534,
+      "sha256": "4feb760af8f7c9dd1fb5c7096e58013952f070ddab8e0a24a559cd7a7fa4af03",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02149000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1585355556,
+        "compressed": 56932,
+        "size": 396534,
+        "offset": 16313743
+      },
+      "suggested_range": {
+        "start": 16313743,
+        "end_inclusive": 16374770,
+        "response_bytes": 61028,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02149000_lump_cida_forcing_leap.txt",
+      "bytes": 756768,
+      "sha256": "f15a385c523b863028571c4d0bf8c7b80d4cd576d1a0cbb2387ad71b626f3f5c",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02149000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 635475747,
+        "compressed": 221096,
+        "size": 756768,
+        "offset": 3195083487
+      },
+      "suggested_range": {
+        "start": 3195083487,
+        "end_inclusive": 3195308678,
+        "response_bytes": 225192,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02152100_streamflow_qc.txt",
+      "bytes": 396772,
+      "sha256": "faf6cfbddf4a49aa649fb208bae4c2f6fd3ae213d24e3633da8731ce2710556f",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02152100_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3111292879,
+        "compressed": 54581,
+        "size": 396772,
+        "offset": 12679452
+      },
+      "suggested_range": {
+        "start": 12679452,
+        "end_inclusive": 12738128,
+        "response_bytes": 58677,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02152100_lump_cida_forcing_leap.txt",
+      "bytes": 756994,
+      "sha256": "f17208cad980cdf5684d3583c22d1445e8215519cc09c9a7b4d9db67096725f1",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02152100_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 325861729,
+        "compressed": 219456,
+        "size": 756994,
+        "offset": 3192941752
+      },
+      "suggested_range": {
+        "start": 3192941752,
+        "end_inclusive": 3193165303,
+        "response_bytes": 223552,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02177000_streamflow_qc.txt",
+      "bytes": 396624,
+      "sha256": "53fab4d79e8b6283c936c2631c11901f977b0b489dc06afbe56bde1c3bfa1e9b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02177000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1154930310,
+        "compressed": 64193,
+        "size": 396624,
+        "offset": 12615130
+      },
+      "suggested_range": {
+        "start": 12615130,
+        "end_inclusive": 12683418,
+        "response_bytes": 68289,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02177000_lump_cida_forcing_leap.txt",
+      "bytes": 756929,
+      "sha256": "613e20ea916e7944a1fbe9ecd2c32066397f07303ec81e5399f1da5dcb9fbd3c",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02177000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2785763536,
+        "compressed": 223455,
+        "size": 756929,
+        "offset": 3194213552
+      },
+      "suggested_range": {
+        "start": 3194213552,
+        "end_inclusive": 3194441102,
+        "response_bytes": 227551,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02215100_streamflow_qc.txt",
+      "bytes": 325756,
+      "sha256": "bfacaad325fdf7ab2e528011314aa6f1639916b674dc521ecd50c64e0d716046",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02215100_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2158992806,
+        "compressed": 48843,
+        "size": 325756,
+        "offset": 13020430
+      },
+      "suggested_range": {
+        "start": 13020430,
+        "end_inclusive": 13073368,
+        "response_bytes": 52939,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02215100_lump_cida_forcing_leap.txt",
+      "bytes": 759999,
+      "sha256": "47fabfc321ba40f5c9e4f4fb989113b0ea8aee6a2d1a5173beaa04d0b4ca8366",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02215100_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3012863131,
+        "compressed": 212520,
+        "size": 759999,
+        "offset": 3187945259
+      },
+      "suggested_range": {
+        "start": 3187945259,
+        "end_inclusive": 3188161874,
+        "response_bytes": 216616,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02216180_streamflow_qc.txt",
+      "bytes": 362754,
+      "sha256": "5b0fb34c08ef4a19779811c71b8e33e169e1005718929428101b1f34f9b39fd7",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02216180_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3114749438,
+        "compressed": 50616,
+        "size": 362754,
+        "offset": 14426279
+      },
+      "suggested_range": {
+        "start": 14426279,
+        "end_inclusive": 14480990,
+        "response_bytes": 54712,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02216180_lump_cida_forcing_leap.txt",
+      "bytes": 760432,
+      "sha256": "2f57af9bd20bece7380aba83886ef52a907ea14e1eac108de947c99b14586a31",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02216180_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3611777101,
+        "compressed": 196614,
+        "size": 760432,
+        "offset": 3198889673
+      },
+      "suggested_range": {
+        "start": 3198889673,
+        "end_inclusive": 3199090382,
+        "response_bytes": 200710,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02324400_streamflow_qc.txt",
+      "bytes": 396786,
+      "sha256": "a3b4e93e69c74c2769ccae068f8f29336e80f38e3d7e7e8be83c1aa6df8bb75b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02324400_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 514601464,
+        "compressed": 57895,
+        "size": 396786,
+        "offset": 14311282
+      },
+      "suggested_range": {
+        "start": 14311282,
+        "end_inclusive": 14373272,
+        "response_bytes": 61991,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02324400_lump_cida_forcing_leap.txt",
+      "bytes": 762684,
+      "sha256": "3a4ab0464e6ef22ffe0d23758e38f36d01acda030703dcce5417698d9b03c5cb",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02324400_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1254820204,
+        "compressed": 195998,
+        "size": 762684,
+        "offset": 3193355920
+      },
+      "suggested_range": {
+        "start": 3193355920,
+        "end_inclusive": 3193556013,
+        "response_bytes": 200094,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02342933_streamflow_qc.txt",
+      "bytes": 360646,
+      "sha256": "9b606403da2671da6996a0f6d8c2267f1ca48bdc335a6b4b7fad65d1c6522346",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02342933_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 4107197998,
+        "compressed": 54401,
+        "size": 360646,
+        "offset": 14862666
+      },
+      "suggested_range": {
+        "start": 14862666,
+        "end_inclusive": 14921162,
+        "response_bytes": 58497,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02342933_lump_cida_forcing_leap.txt",
+      "bytes": 760125,
+      "sha256": "bc553cc09f979c6daea101bfdd07e4530921760705bdf7e13f7e2efaaee31148",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02342933_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2016648870,
+        "compressed": 210184,
+        "size": 760125,
+        "offset": 3187734927
+      },
+      "suggested_range": {
+        "start": 3187734927,
+        "end_inclusive": 3187949206,
+        "response_bytes": 214280,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02349900_streamflow_qc.txt",
+      "bytes": 397092,
+      "sha256": "af0e7a43d75dc93f16628d34c04ed2d116422b9ef200520ad1081215b44b798e",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02349900_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2702890023,
+        "compressed": 56214,
+        "size": 397092,
+        "offset": 16198522
+      },
+      "suggested_range": {
+        "start": 16198522,
+        "end_inclusive": 16258831,
+        "response_bytes": 60310,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02349900_lump_cida_forcing_leap.txt",
+      "bytes": 760074,
+      "sha256": "72905e8b1b7cbd796a547bde935c237681f86a4e590780613b3f6669d198bb44",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02349900_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3491085146,
+        "compressed": 201829,
+        "size": 760074,
+        "offset": 3195962477
+      },
+      "suggested_range": {
+        "start": 3195962477,
+        "end_inclusive": 3196168401,
+        "response_bytes": 205925,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02350900_streamflow_qc.txt",
+      "bytes": 337770,
+      "sha256": "93df9f8e918e5b55887044104f89e5df1ec07ec6422687d4d440c5251d422c2e",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02350900_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2493653668,
+        "compressed": 54051,
+        "size": 337770,
+        "offset": 17145574
+      },
+      "suggested_range": {
+        "start": 17145574,
+        "end_inclusive": 17203720,
+        "response_bytes": 58147,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02350900_lump_cida_forcing_leap.txt",
+      "bytes": 760145,
+      "sha256": "bc1eee7f5c3462b13be69ff24996666b089dda7e0b343887e55e1908afcffe90",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02350900_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1789123243,
+        "compressed": 221056,
+        "size": 760145,
+        "offset": 3201859462
+      },
+      "suggested_range": {
+        "start": 3201859462,
+        "end_inclusive": 3202084613,
+        "response_bytes": 225152,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02361000_streamflow_qc.txt",
+      "bytes": 397066,
+      "sha256": "9ca34863c29d9ceb65e861d5789b87f0847182a6d8dac95f1cd1e1f06a368710",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02361000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 495377708,
+        "compressed": 64752,
+        "size": 397066,
+        "offset": 15373439
+      },
+      "suggested_range": {
+        "start": 15373439,
+        "end_inclusive": 15442286,
+        "response_bytes": 68848,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02361000_lump_cida_forcing_leap.txt",
+      "bytes": 760596,
+      "sha256": "f393991a2046f7fd60d3df73a1e80169121a4cce5bf4e611a1b3f7b23906bf25",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02361000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3728951431,
+        "compressed": 219653,
+        "size": 760596,
+        "offset": 3185821328
+      },
+      "suggested_range": {
+        "start": 3185821328,
+        "end_inclusive": 3186045076,
+        "response_bytes": 223749,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02363000_streamflow_qc.txt",
+      "bytes": 308906,
+      "sha256": "a4d00cdc1286c99a49759386b3412fcae8fea1dcbd8be00cd0abb5e527d50da1",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02363000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1415446020,
+        "compressed": 49212,
+        "size": 308906,
+        "offset": 13453386
+      },
+      "suggested_range": {
+        "start": 13453386,
+        "end_inclusive": 13506693,
+        "response_bytes": 53308,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02363000_lump_cida_forcing_leap.txt",
+      "bytes": 760151,
+      "sha256": "8469539006c0f6e03279c44058fc2db3bea1048fc0ba8667917711d2e0a3f7d9",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02363000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2506181844,
+        "compressed": 219511,
+        "size": 760151,
+        "offset": 3202698445
+      },
+      "suggested_range": {
+        "start": 3202698445,
+        "end_inclusive": 3202922051,
+        "response_bytes": 223607,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02369800_streamflow_qc.txt",
+      "bytes": 396404,
+      "sha256": "2f1312e4254f5f4f5c7b1d1f930117a0c4c1d7a414fac7e498edaf5c40f39c7b",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02369800_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2603585726,
+        "compressed": 57647,
+        "size": 396404,
+        "offset": 14577461
+      },
+      "suggested_range": {
+        "start": 14577461,
+        "end_inclusive": 14639203,
+        "response_bytes": 61743,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02369800_lump_cida_forcing_leap.txt",
+      "bytes": 761224,
+      "sha256": "720f6996f60bf1e4e4c029d09b5e092654334923d18ebb0fea051520fe7d2a9e",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02369800_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 756277271,
+        "compressed": 201210,
+        "size": 761224,
+        "offset": 3188763170
+      },
+      "suggested_range": {
+        "start": 3188763170,
+        "end_inclusive": 3188968475,
+        "response_bytes": 205306,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02371500_streamflow_qc.txt",
+      "bytes": 396596,
+      "sha256": "4f76715d7aa45c70dc1d6dc241ee3af9c0a1f69067ca989af29d3c99a858b50d",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02371500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2382246763,
+        "compressed": 63333,
+        "size": 396596,
+        "offset": 15438320
+      },
+      "suggested_range": {
+        "start": 15438320,
+        "end_inclusive": 15505748,
+        "response_bytes": 67429,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02371500_lump_cida_forcing_leap.txt",
+      "bytes": 760166,
+      "sha256": "3d18532ee5dd785f9550fde4aefa3796ed1122412a2bcaee873e05b34906b2a1",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02371500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1088825906,
+        "compressed": 220417,
+        "size": 760166,
+        "offset": 3202477880
+      },
+      "suggested_range": {
+        "start": 3202477880,
+        "end_inclusive": 3202702392,
+        "response_bytes": 224513,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02374500_streamflow_qc.txt",
+      "bytes": 396804,
+      "sha256": "44330808297ff3383ff71c40f82f64f7a7c450ce8ed1fc4e970038ede72da4b9",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02374500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3375002870,
+        "compressed": 60472,
+        "size": 396804,
+        "offset": 17259235
+      },
+      "suggested_range": {
+        "start": 17259235,
+        "end_inclusive": 17323802,
+        "response_bytes": 64568,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02374500_lump_cida_forcing_leap.txt",
+      "bytes": 760595,
+      "sha256": "c5b7c2a22f65ad0e7d3b14dfc03999679123b20080040da4d2b84c0625022d28",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02374500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 12651300,
+        "compressed": 208015,
+        "size": 760595,
+        "offset": 3199929704
+      },
+      "suggested_range": {
+        "start": 3199929704,
+        "end_inclusive": 3200141814,
+        "response_bytes": 212111,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02408540_streamflow_qc.txt",
+      "bytes": 388172,
+      "sha256": "0b4de08ad21983f049786ff01f99be48547100dfcefea6213314cf15868d921a",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02408540_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2341585709,
+        "compressed": 60978,
+        "size": 388172,
+        "offset": 14250175
+      },
+      "suggested_range": {
+        "start": 14250175,
+        "end_inclusive": 14315248,
+        "response_bytes": 65074,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02408540_lump_cida_forcing_leap.txt",
+      "bytes": 758972,
+      "sha256": "620098a1b93701f1631b2b1a07520d18d31f17cbf079e647a7e2bd9692c09cb2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02408540_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2079703555,
+        "compressed": 221758,
+        "size": 758972,
+        "offset": 3199707798
+      },
+      "suggested_range": {
+        "start": 3199707798,
+        "end_inclusive": 3199933651,
+        "response_bytes": 225854,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02422500_streamflow_qc.txt",
+      "bytes": 396940,
+      "sha256": "214cb7b4cea1189428648cfd3718211ee174eec13579f86d4b89a86e1be12953",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02422500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2252683130,
+        "compressed": 60447,
+        "size": 396940,
+        "offset": 16671898
+      },
+      "suggested_range": {
+        "start": 16671898,
+        "end_inclusive": 16736440,
+        "response_bytes": 64543,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02422500_lump_cida_forcing_leap.txt",
+      "bytes": 759551,
+      "sha256": "0ac91c9e51bee1b8408e2870769742155611114af5167238d0439790d19a27ea",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02422500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2608122621,
+        "compressed": 218676,
+        "size": 759551,
+        "offset": 3196364248
+      },
+      "suggested_range": {
+        "start": 3196364248,
+        "end_inclusive": 3196587019,
+        "response_bytes": 222772,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02427250_streamflow_qc.txt",
+      "bytes": 286277,
+      "sha256": "6940f2953a6a94c1206702a5f1462963090406427312ce875ae1d76384d36fa2",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02427250_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 583371731,
+        "compressed": 43707,
+        "size": 286277,
+        "offset": 15229426
+      },
+      "suggested_range": {
+        "start": 15229426,
+        "end_inclusive": 15277228,
+        "response_bytes": 47803,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02427250_lump_cida_forcing_leap.txt",
+      "bytes": 760292,
+      "sha256": "3e210bdf958dd9e76a070a326a814cb71d9047022d307a7c4ae97f2904e26d93",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02427250_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1530037039,
+        "compressed": 212142,
+        "size": 760292,
+        "offset": 3200137867
+      },
+      "suggested_range": {
+        "start": 3200137867,
+        "end_inclusive": 3200354104,
+        "response_bytes": 216238,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02464000_streamflow_qc.txt",
+      "bytes": 396590,
+      "sha256": "468fd655a5b3679785f859e849639c1be39d66cc7f03ebe633254fc4a6c39469",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02464000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2564598981,
+        "compressed": 62826,
+        "size": 396590,
+        "offset": 12268428
+      },
+      "suggested_range": {
+        "start": 12268428,
+        "end_inclusive": 12335349,
+        "response_bytes": 66922,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02464000_lump_cida_forcing_leap.txt",
+      "bytes": 758941,
+      "sha256": "e9a94a719888516cdab6411c0efc8dc029af0367483ef8eebf7b832a751ae0e0",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02464000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2660847166,
+        "compressed": 218698,
+        "size": 758941,
+        "offset": 3186893137
+      },
+      "suggested_range": {
+        "start": 3186893137,
+        "end_inclusive": 3187115930,
+        "response_bytes": 222794,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02464360_streamflow_qc.txt",
+      "bytes": 320657,
+      "sha256": "41a518ab90122f8933b5e11640d47b3675057144542150028dc978ab6b1d752e",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02464360_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3670967259,
+        "compressed": 45373,
+        "size": 320657,
+        "offset": 13620677
+      },
+      "suggested_range": {
+        "start": 13620677,
+        "end_inclusive": 13670145,
+        "response_bytes": 49469,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02464360_lump_cida_forcing_leap.txt",
+      "bytes": 759124,
+      "sha256": "931b4881c4228e5f88c718e27b17d8fefb01b8d71538025e6ce59e7b71d3bce2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02464360_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 824689785,
+        "compressed": 211168,
+        "size": 759124,
+        "offset": 3203584870
+      },
+      "suggested_range": {
+        "start": 3203584870,
+        "end_inclusive": 3203800133,
+        "response_bytes": 215264,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02479155_streamflow_qc.txt",
+      "bytes": 396750,
+      "sha256": "edc6401890049da1a26bda5fa38e3adfc35643a3eb51908256112d4350f6344f",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/03/02479155_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 525471044,
+        "compressed": 57267,
+        "size": 396750,
+        "offset": 13231492
+      },
+      "suggested_range": {
+        "start": 13231492,
+        "end_inclusive": 13292854,
+        "response_bytes": 61363,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/02479155_lump_cida_forcing_leap.txt",
+      "bytes": 761172,
+      "sha256": "b08bc00d995b010d99acdc65eeea4edd1de414c1354ad13fd8fff93a26423bbc",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02479155_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3893085542,
+        "compressed": 204287,
+        "size": 761172,
+        "offset": 3186467815
+      },
+      "suggested_range": {
+        "start": 3186467815,
+        "end_inclusive": 3186676197,
+        "response_bytes": 208383,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06803510_streamflow_qc.txt",
+      "bytes": 399326,
+      "sha256": "0ae79cbb8acfdf3c9f6e2ec9d6164d0f5db794da4600fe0ffcb3e398c6fb258c",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/10/06803510_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 67261649,
+        "compressed": 55313,
+        "size": 399326,
+        "offset": 8566246
+      },
+      "suggested_range": {
+        "start": 8566246,
+        "end_inclusive": 8625654,
+        "response_bytes": 59409,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06803510_lump_cida_forcing_leap.txt",
+      "bytes": 756102,
+      "sha256": "de70128bef5c1ffca699964d364b6a4ae20457270e3a196a799c9ea2990c4ae3",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06803510_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3687520130,
+        "compressed": 210158,
+        "size": 756102,
+        "offset": 3159396865
+      },
+      "suggested_range": {
+        "start": 3159396865,
+        "end_inclusive": 3159611118,
+        "response_bytes": 214254,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06876700_streamflow_qc.txt",
+      "bytes": 397980,
+      "sha256": "cbefa0ac36dfdf567d45e20e67af305a5a0bea2c4e2c90bfb99f509561ec32ba",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/10/06876700_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3784667888,
+        "compressed": 56319,
+        "size": 397980,
+        "offset": 6671108
+      },
+      "suggested_range": {
+        "start": 6671108,
+        "end_inclusive": 6731522,
+        "response_bytes": 60415,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06876700_lump_cida_forcing_leap.txt",
+      "bytes": 755892,
+      "sha256": "7e8122b108d7448a80cccbb923bf9b975010a0052e8b6fc0ca9656aa93942e60",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06876700_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 417675505,
+        "compressed": 220079,
+        "size": 755892,
+        "offset": 3167279620
+      },
+      "suggested_range": {
+        "start": 3167279620,
+        "end_inclusive": 3167503794,
+        "response_bytes": 224175,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06892000_streamflow_qc.txt",
+      "bytes": 398348,
+      "sha256": "09ab4c554bce915d5e9b87f7817d981e6463cafb5824bb665401006d1f684aa1",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/10/06892000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2992626428,
+        "compressed": 61655,
+        "size": 398348,
+        "offset": 9505638
+      },
+      "suggested_range": {
+        "start": 9505638,
+        "end_inclusive": 9571388,
+        "response_bytes": 65751,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06892000_lump_cida_forcing_leap.txt",
+      "bytes": 756545,
+      "sha256": "7f65e53890351b382e46f7282ccd58e1211a7fe14e72bbdf7ccba49a1f703371",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06892000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2303495167,
+        "compressed": 223434,
+        "size": 756545,
+        "offset": 3166388390
+      },
+      "suggested_range": {
+        "start": 3166388390,
+        "end_inclusive": 3166615919,
+        "response_bytes": 227530,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06910800_streamflow_qc.txt",
+      "bytes": 396748,
+      "sha256": "b2ef4241e8e10c58254be09e89c61b66f92b9bcc3bbaeb442f07ef2a44e7a1b4",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/10/06910800_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3333701163,
+        "compressed": 59191,
+        "size": 396748,
+        "offset": 7912830
+      },
+      "suggested_range": {
+        "start": 7912830,
+        "end_inclusive": 7976116,
+        "response_bytes": 63287,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/06910800_lump_cida_forcing_leap.txt",
+      "bytes": 756515,
+      "sha256": "7f16eec4d5277b7b54c73cb447dacbae60473ff7b640e36a950d20432ba5c452",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06910800_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3172791558,
+        "compressed": 216973,
+        "size": 756515,
+        "offset": 3172583822
+      },
+      "suggested_range": {
+        "start": 3172583822,
+        "end_inclusive": 3172804890,
+        "response_bytes": 221069,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12035000_streamflow_qc.txt",
+      "bytes": 396486,
+      "sha256": "17fff615818b2d63ec8fc6d3a93b891d2cb0243e0f3644ac7864cd7d5623c055",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12035000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2687282711,
+        "compressed": 64794,
+        "size": 396486,
+        "offset": 28931441
+      },
+      "suggested_range": {
+        "start": 28931441,
+        "end_inclusive": 29000330,
+        "response_bytes": 68890,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12035000_lump_cida_forcing_leap.txt",
+      "bytes": 747244,
+      "sha256": "28a0ce82a5d7c50ab8886adb10140abe16945d71e369d70f57450578d3161a38",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12035000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1736763230,
+        "compressed": 227083,
+        "size": 747244,
+        "offset": 3249737255
+      },
+      "suggested_range": {
+        "start": 3249737255,
+        "end_inclusive": 3249968433,
+        "response_bytes": 231179,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12056500_streamflow_qc.txt",
+      "bytes": 396580,
+      "sha256": "4407675526d61bc4333bcf75502d7b9233ff87d266166d1846f49d03aef7449e",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12056500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1839420575,
+        "compressed": 63654,
+        "size": 396580,
+        "offset": 29171096
+      },
+      "suggested_range": {
+        "start": 29171096,
+        "end_inclusive": 29238845,
+        "response_bytes": 67750,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12056500_lump_cida_forcing_leap.txt",
+      "bytes": 746356,
+      "sha256": "a88c92581f763c657a6018e9d6c0ad31d70f9e8091f3392b1be8e1e54090780f",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12056500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 500824788,
+        "compressed": 225248,
+        "size": 746356,
+        "offset": 3260422739
+      },
+      "suggested_range": {
+        "start": 3260422739,
+        "end_inclusive": 3260652082,
+        "response_bytes": 229344,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12092000_streamflow_qc.txt",
+      "bytes": 397748,
+      "sha256": "fa53a3077adb28bbc8de66badf03f2c9fb7fb5312431f74d65d806d308481bf0",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12092000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1874919181,
+        "compressed": 63411,
+        "size": 397748,
+        "offset": 33556138
+      },
+      "suggested_range": {
+        "start": 33556138,
+        "end_inclusive": 33623644,
+        "response_bytes": 67507,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12092000_lump_cida_forcing_leap.txt",
+      "bytes": 746547,
+      "sha256": "f6d29a829ad21fbeaad7243734b167cb09bc7cea295886e10f3a84285bbcd304",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12092000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2622974306,
+        "compressed": 226095,
+        "size": 746547,
+        "offset": 3264651856
+      },
+      "suggested_range": {
+        "start": 3264651856,
+        "end_inclusive": 3264882046,
+        "response_bytes": 230191,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12095000_streamflow_qc.txt",
+      "bytes": 311726,
+      "sha256": "d137ed6e37623eb810523d336db1e7e4711b8adb07b5815b33f6a5a4796a1404",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12095000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3484499889,
+        "compressed": 47489,
+        "size": 311726,
+        "offset": 28996364
+      },
+      "suggested_range": {
+        "start": 28996364,
+        "end_inclusive": 29047948,
+        "response_bytes": 51585,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12095000_lump_cida_forcing_leap.txt",
+      "bytes": 745638,
+      "sha256": "0dda9fd7dfaae941ec5eddf5115dee0aaf169ea3c7a132100c894da4869951bd",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12095000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2338682318,
+        "compressed": 223787,
+        "size": 745638,
+        "offset": 3263540647
+      },
+      "suggested_range": {
+        "start": 3263540647,
+        "end_inclusive": 3263768529,
+        "response_bytes": 227883,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12115000_streamflow_qc.txt",
+      "bytes": 398398,
+      "sha256": "904cf614990ca3ce8f9fb489c346cbb4e87d7132d9b4634c4f8b838a4d945a05",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12115000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1807214090,
+        "compressed": 60934,
+        "size": 398398,
+        "offset": 33619678
+      },
+      "suggested_range": {
+        "start": 33619678,
+        "end_inclusive": 33684707,
+        "response_bytes": 65030,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12115000_lump_cida_forcing_leap.txt",
+      "bytes": 745564,
+      "sha256": "d43b753c9f4f97834cd62e4884f4644ded12e4f7e0a373a869bf99d9d18bad66",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12115000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2856748397,
+        "compressed": 224183,
+        "size": 745564,
+        "offset": 3250636964
+      },
+      "suggested_range": {
+        "start": 3250636964,
+        "end_inclusive": 3250865242,
+        "response_bytes": 228279,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12141300_streamflow_qc.txt",
+      "bytes": 396848,
+      "sha256": "3a5a4bc225591c441654b2e8a9ff595ffb7a6c0459e18366e4697ca1f3f7f103",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12141300_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3345949776,
+        "compressed": 64563,
+        "size": 396848,
+        "offset": 33801267
+      },
+      "suggested_range": {
+        "start": 33801267,
+        "end_inclusive": 33869925,
+        "response_bytes": 68659,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12141300_lump_cida_forcing_leap.txt",
+      "bytes": 745735,
+      "sha256": "1b62247f3d49ce95085a790b5db95b4d6b83f1f2e9115435bd9743cf08878920",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12141300_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2902884975,
+        "compressed": 226086,
+        "size": 745735,
+        "offset": 3267356656
+      },
+      "suggested_range": {
+        "start": 3267356656,
+        "end_inclusive": 3267586837,
+        "response_bytes": 230182,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12186000_streamflow_qc.txt",
+      "bytes": 396670,
+      "sha256": "9c22b19dbe721ca858c4bcdba93e47aca4cbc818632bce3802ba5827e66c4702",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12186000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 4217234694,
+        "compressed": 64688,
+        "size": 396670,
+        "offset": 29106279
+      },
+      "suggested_range": {
+        "start": 29106279,
+        "end_inclusive": 29175062,
+        "response_bytes": 68784,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12186000_lump_cida_forcing_leap.txt",
+      "bytes": 745895,
+      "sha256": "3a100bc81a1bb0f4072e93680ae935889d86131a77035b68cd43b04e9a777ae2",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12186000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1705739838,
+        "compressed": 226461,
+        "size": 745895,
+        "offset": 3261761771
+      },
+      "suggested_range": {
+        "start": 3261761771,
+        "end_inclusive": 3261992327,
+        "response_bytes": 230557,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12414500_streamflow_qc.txt",
+      "bytes": 399012,
+      "sha256": "fd20af220f339cacbf16e5a75521a2c811b903fa9aa81719e85368e2ca373671",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12414500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 2933526446,
+        "compressed": 64969,
+        "size": 399012,
+        "offset": 30146995
+      },
+      "suggested_range": {
+        "start": 30146995,
+        "end_inclusive": 30216059,
+        "response_bytes": 69065,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12414500_lump_cida_forcing_leap.txt",
+      "bytes": 747445,
+      "sha256": "d016973634444bf90ae5322158b974bc56be1ca3cd10be7ae8b5f34e3e3b352b",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12414500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1951018442,
+        "compressed": 228810,
+        "size": 747445,
+        "offset": 3258184980
+      },
+      "suggested_range": {
+        "start": 3258184980,
+        "end_inclusive": 3258417885,
+        "response_bytes": 232906,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12488500_streamflow_qc.txt",
+      "bytes": 397536,
+      "sha256": "d76ebb7d169554c06623ded4b1cd54bc8e8db37635b1bcbe1ff52e029151bbc9",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/12488500_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1665030620,
+        "compressed": 59741,
+        "size": 397536,
+        "offset": 31888290
+      },
+      "suggested_range": {
+        "start": 31888290,
+        "end_inclusive": 31952126,
+        "response_bytes": 63837,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/12488500_lump_cida_forcing_leap.txt",
+      "bytes": 745995,
+      "sha256": "8138cd40880e2c210fd3e82c4a4465e41bcbcc9fa28dda55d9596b57df175a51",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12488500_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3822692365,
+        "compressed": 223944,
+        "size": 745995,
+        "offset": 3266461592
+      },
+      "suggested_range": {
+        "start": 3266461592,
+        "end_inclusive": 3266689631,
+        "response_bytes": 228040,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/13337000_streamflow_qc.txt",
+      "bytes": 397550,
+      "sha256": "7e139f5302c66a8b741cbafd4a3842425df6afaca6695cd75ec248879966033a",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/13337000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 168276083,
+        "compressed": 65114,
+        "size": 397550,
+        "offset": 31601834
+      },
+      "suggested_range": {
+        "start": 31601834,
+        "end_inclusive": 31671043,
+        "response_bytes": 69210,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/13337000_lump_cida_forcing_leap.txt",
+      "bytes": 747863,
+      "sha256": "03f47d537ff03445dbbf7b717d81a7ebc09665955eaefb7e9c485626e2c558b5",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/13337000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3313663594,
+        "compressed": 230890,
+        "size": 747863,
+        "offset": 3269138546
+      },
+      "suggested_range": {
+        "start": 3269138546,
+        "end_inclusive": 3269373531,
+        "response_bytes": 234986,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/13340600_streamflow_qc.txt",
+      "bytes": 397152,
+      "sha256": "8853d43743dd2bd3708e75db317f420fb71c6001d24d87d4230e2fe4e6b22f43",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/13340600_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 122827955,
+        "compressed": 63831,
+        "size": 397152,
+        "offset": 31948160
+      },
+      "suggested_range": {
+        "start": 31948160,
+        "end_inclusive": 32016086,
+        "response_bytes": 67927,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/13340600_lump_cida_forcing_leap.txt",
+      "bytes": 747702,
+      "sha256": "15debc0147553548c8a57efff32a8d82e51b9789ef34bc3749d58f82b42a05e8",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/13340600_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 36060932,
+        "compressed": 230027,
+        "size": 747702,
+        "offset": 3262214708
+      },
+      "suggested_range": {
+        "start": 3262214708,
+        "end_inclusive": 3262448830,
+        "response_bytes": 234123,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/14137000_streamflow_qc.txt",
+      "bytes": 397602,
+      "sha256": "249fd93e100e5d74612cfe14152b4db0e335e66b7db55d0738b626de8cf36d5f",
+      "bundled": false,
+      "kind": "camels_flow",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/usgs_streamflow/17/14137000_streamflow_qc.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 1056644242,
+        "compressed": 63920,
+        "size": 397602,
+        "offset": 30912121
+      },
+      "suggested_range": {
+        "start": 30912121,
+        "end_inclusive": 30980136,
+        "response_bytes": 68016,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "camels/14137000_lump_cida_forcing_leap.txt",
+      "bytes": 745737,
+      "sha256": "d1f4870bfac475359ec9d184b834091a011367549de97cff424527696c0d16b3",
+      "bundled": false,
+      "kind": "camels_forcing",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "archive_bytes": 3406626583,
+      "zip_member": {
+        "name": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/14137000_lump_cida_forcing_leap.txt",
+        "flags": 0,
+        "method": 8,
+        "crc32": 3981802985,
+        "compressed": 225063,
+        "size": 745737,
+        "offset": 3256625111
+      },
+      "suggested_range": {
+        "start": 3256625111,
+        "end_inclusive": 3256854269,
+        "response_bytes": 229159,
+        "require_http_status": 206,
+        "require_member_crc32": true
+      },
+      "whole_archive_hash_verified": false
+    },
+    {
+      "path": "weather/coordinates/basin-0.bin",
+      "bytes": 14739,
+      "sha256": "9f0a63add30eb4a7a619ac93f7f485d11fe221221199440fbd616b467b77c392",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/0"
+    },
+    {
+      "path": "weather/coordinates/basin-1.bin",
+      "bytes": 15213,
+      "sha256": "613bc9b3ae22a0152b77659f365b88cfd7a1bb954b68314c919cb967e013699f",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/1"
+    },
+    {
+      "path": "weather/coordinates/basin-2.bin",
+      "bytes": 16521,
+      "sha256": "25633a661a6ba4e8f22f33fe5ef7140034efbfe413945bd0cf76c3239e6f269a",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/2"
+    },
+    {
+      "path": "weather/coordinates/basin-3.bin",
+      "bytes": 16192,
+      "sha256": "fde00085a04f4f81fe4a0d302fb3180f5ee6cec72e3503f9b9f3ba9dd7d80340",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/basin/3"
+    },
+    {
+      "path": "weather/coordinates/date-0.bin",
+      "bytes": 835,
+      "sha256": "520dff4783e19ae9ddca02021eabb4a540ff2dacd447a4393965834f41b0693d",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/date/0"
+    },
+    {
+      "path": "weather/coordinates/lead_time-0.bin",
+      "bytes": 56,
+      "sha256": "a7171b347c1b5407bad04af0ac03f1f6a6d21dd300075efd7fec81f504d1d758",
+      "bundled": false,
+      "kind": "weather_coordinate",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/lead_time/0"
+    },
+    {
+      "path": "weather/chunks/17.0.0.blosc",
+      "bytes": 64129286,
+      "sha256": "8e32033fc8a3279678393e410ef850772c6b727e079d07901802d1839aa463df",
+      "bundled": false,
+      "kind": "weather_block",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/chirpsgefs_precipitation/17.0.0",
+      "compressed_block": true,
+      "may_contain_dates_outside_the_numeric_window": true
+    },
+    {
+      "path": "weather/chunks/18.0.0.blosc",
+      "bytes": 63463206,
+      "sha256": "5493f7b05094810bf61ec8537db1f194ab9023be46ff61eeaaf748ae24460de6",
+      "bundled": false,
+      "kind": "weather_block",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/chirpsgefs_precipitation/18.0.0",
+      "compressed_block": true,
+      "may_contain_dates_outside_the_numeric_window": true
+    },
+    {
+      "path": "weather/chunks/19.0.0.blosc",
+      "bytes": 64705391,
+      "sha256": "c6b673e5f99732c2d58d525497a7a6a2235a4e2bc5a4a75d6584cb8b68327f54",
+      "bundled": false,
+      "kind": "weather_block",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/chirpsgefs_precipitation/19.0.0",
+      "compressed_block": true,
+      "may_contain_dates_outside_the_numeric_window": true
+    },
+    {
+      "path": "weather/chunks/21.0.0.blosc",
+      "bytes": 58563744,
+      "sha256": "510e39e5e08e79a0839138c244ff1a7d13f51c1d16774209114f0b6c75a32d5a",
+      "bundled": false,
+      "kind": "weather_block",
+      "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/chirpsgefs_precipitation/21.0.0",
+      "compressed_block": true,
+      "may_contain_dates_outside_the_numeric_window": true
+    },
+    {
+      "path": "metadata/weather.zmetadata.json",
+      "bytes": 3903,
+      "sha256": "07e0c558cd57d818831a39b3d419c04383b7c3a8709680ae53c0ae396259ce9e",
+      "bundled": true,
+      "kind": "published_weather_metadata"
+    },
+    {
+      "path": "weather/coordinate-audit.json",
+      "bytes": 1994,
+      "sha256": "82197af46958df5be77f30360bdb3c648897a33898430edba4abf83e1afd167d",
+      "bundled": true,
+      "kind": "derived_coordinate_identity"
+    },
+    {
+      "path": "weather/chunks/17.0.0.fetch.json",
+      "bytes": 297,
+      "sha256": "3768a996b141d1d6e2e86f4fc6d67e47bcabb6f434e94c6d7ab8865ba50cd8bb",
+      "bundled": true,
+      "kind": "expected_weather_identity"
+    },
+    {
+      "path": "weather/chunks/18.0.0.fetch.json",
+      "bytes": 297,
+      "sha256": "fabdd83525297bc37becc3ab97d88f0f9b50c7f1edc254c911c393444d1b06f5",
+      "bundled": true,
+      "kind": "expected_weather_identity"
+    },
+    {
+      "path": "weather/chunks/19.0.0.fetch.json",
+      "bytes": 297,
+      "sha256": "59abff4c3a0322c3364286cecc68fe2d92f7125cf7fed69f95b124bf98a3ef66",
+      "bundled": true,
+      "kind": "expected_weather_identity"
+    },
+    {
+      "path": "weather/chunks/21.0.0.fetch.json",
+      "bytes": 297,
+      "sha256": "aca7ad2f9184d9b637878e2c45d7c122aa2708d056524ab180a204bd98a48de5",
+      "bundled": true,
+      "kind": "expected_weather_identity"
+    },
+    {
+      "path": "metadata/site-attributes.json",
+      "bytes": 19669,
+      "sha256": "134a6e97992ca03be42daee22c88b3b47c710dc9d49c8ecaac3ce9b383155084",
+      "bundled": true,
+      "kind": "derived_static_attributes"
+    }
+  ],
+  "sources_manifest": {
+    "path": "public-sources.json",
+    "bytes": 43845,
+    "sha256": "0deb7711c1312fc5f8a1813f772d6e459fc61b32d04c5a5bf32b6395a4422d51"
+  },
+  "input_settings": {
+    "path": "input-settings.example.json",
+    "bytes": 736,
+    "sha256": "a08e1f3fe5d35c39e77bcf82f73b3c5e68b5f7b87c8931b01bda77031da98edf"
+  },
+  "external_files": 130,
+  "external_bytes": 319435036,
+  "bundled_files": 7,
+  "bundled_bytes": 26754,
+  "full_camels_archive_bytes": 3406626583,
+  "full_archive_download_required": false,
+  "whole_archive_hash_verified": false,
+  "expected_camels_partial_response_bytes": 17162531,
+  "numeric_window": {
+    "start": "2004-01-02",
+    "stop_exclusive": "2004-01-16"
+  },
+  "external_downloads_performed": false,
+  "arrays_or_model_weights_embedded": false,
+  "permits_unsealed_later_values": false,
+  "execution_admitted": false
+}

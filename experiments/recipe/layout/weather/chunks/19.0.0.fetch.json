@@ -1,0 +1,6 @@
+{
+  "sha256": "c6b673e5f99732c2d58d525497a7a6a2235a4e2bc5a4a75d6584cb8b68327f54",
+  "bytes": 64705391,
+  "url": "https://storage.googleapis.com/caravan-multimet/v1.1/CHIRPS_GEFS/timeseries.zarr/chirpsgefs_precipitation/19.0.0",
+  "role": "expected_published_identity_not_a_new_download_receipt"
+}

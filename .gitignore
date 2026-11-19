@@ -1,0 +1,38 @@
+# Environments and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and generated experiment outputs
+/data/
+/raw/
+/runs/
+/outputs/
+/tmp/
+*.pt
+*.pth
+*.npz
+*.npy
+*.blosc
+*.bin
+*.ckpt
+*.safetensors
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

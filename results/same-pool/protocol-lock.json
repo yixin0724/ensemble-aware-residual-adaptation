@@ -1,0 +1,250 @@
+{
+  "format": "same_pool_weighting_sensitivity_v1",
+  "created_utc": "2026-11-18T06:40:37.163931+00:00",
+  "role": "post_study_development_sensitivity",
+  "all_later_values_previously_read": true,
+  "new_independent_confirmation": false,
+  "new_base_training": false,
+  "phases": {
+    "selection": {
+      "bundle": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/early-bundle.json",
+        "bytes": 2570,
+        "sha256": "31426e5c517b54feeb46385104e4d771b79b2d67bf093ff4b963785effb9d09f"
+      },
+      "grid_manifest": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/selection/manifest.json",
+        "bytes": 99835,
+        "sha256": "7e85b461d4417d8d4c1d4d72376e428ef97aa0b6598903e19a430fcaa0a87270"
+      },
+      "grid": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/selection/data.npz",
+        "bytes": 7008471,
+        "sha256": "a4637d2adb46f2ffd183bc8edf1d139284bb658409e1b846b5eb097149dcee8c"
+      },
+      "predictions": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/attempts/1794824436617958000-seal/selection-points.npz",
+        "bytes": 19215526,
+        "sha256": "86542b50b7605d2fae737683817bb7e9e27955dd9d42a6b56710c39987d4ebb4"
+      },
+      "parent_report": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/early-ready.json",
+        "bytes": 1967475,
+        "sha256": "fae91565cd13331b9cb14525fdf704bf149d595193db278599d8485f1eeea010"
+      },
+      "issue_calendar": {
+        "directory": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/selection",
+        "manifest_sha256": "7e85b461d4417d8d4c1d4d72376e428ef97aa0b6598903e19a430fcaa0a87270",
+        "issue_start": "2008-01-02",
+        "issue_stop": "2009-01-01",
+        "observed_target_stop": "2009-01-01",
+        "history_stop": "2009-01-01"
+      },
+      "score_calendar": {
+        "target_start": "2008-01-01",
+        "target_stop": "2009-01-01",
+        "mature_through": "2009-01-02"
+      }
+    },
+    "development": {
+      "bundle": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/later-bundle.json",
+        "bytes": 2574,
+        "sha256": "aeea9cd6e28f233d51ded188ba5cdca8907fe7448cda2ebf7f9ae1e97e243b78"
+      },
+      "grid_manifest": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/development/manifest.json",
+        "bytes": 100699,
+        "sha256": "1953ef34b6308aa42eca4942fe274f975d8221dc77093d3be5030e5e49021fb7"
+      },
+      "grid": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/development/data.npz",
+        "bytes": 40704355,
+        "sha256": "55d7d64177f5bee5e33e4e05f7af2888697afb18c64e4e1d18f39359dd514c36"
+      },
+      "predictions": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/attempts/1794829253291823000-evaluate/points.npz",
+        "bytes": 111505499,
+        "sha256": "dd4724008b0f3419ad2160b3b823f069ba28be4ef906310e10281533e0814bd1"
+      },
+      "parent_report": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/evaluation/report.json",
+        "bytes": 679928,
+        "sha256": "be3e4a35a33b7f0ca85cc6d2896d7a48fb747448876e618170e12dcc68b9c35b"
+      },
+      "issue_calendar": {
+        "directory": "background-risk-confirmation-2026-11-12/results/confirmation-v1/inputs/independent-grid/development",
+        "manifest_sha256": "1953ef34b6308aa42eca4942fe274f975d8221dc77093d3be5030e5e49021fb7",
+        "issue_start": "2009-01-02",
+        "issue_stop": "2015-01-01",
+        "observed_target_stop": "2015-01-01",
+        "history_stop": "2015-01-01"
+      },
+      "score_calendar": {
+        "target_start": "2009-01-01",
+        "target_stop": "2015-01-01",
+        "mature_through": "2015-01-02"
+      }
+    }
+  },
+  "sites": [
+    "01440400",
+    "01532000",
+    "01547700",
+    "01550000",
+    "01552000",
+    "01596500",
+    "01632000",
+    "01632900",
+    "01639500",
+    "01644000",
+    "01664000",
+    "02027000",
+    "02027500",
+    "02028500",
+    "02070000",
+    "02074500",
+    "02111180",
+    "02111500",
+    "02112120",
+    "02112360",
+    "02118500",
+    "02128000",
+    "02140991",
+    "02143000",
+    "02149000",
+    "02152100",
+    "02177000",
+    "02215100",
+    "02216180",
+    "02324400",
+    "02342933",
+    "02349900",
+    "02350900",
+    "02361000",
+    "02363000",
+    "02369800",
+    "02371500",
+    "02374500",
+    "02408540",
+    "02422500",
+    "02427250",
+    "02464000",
+    "02464360",
+    "02479155",
+    "06803510",
+    "06876700",
+    "06892000",
+    "06910800",
+    "12035000",
+    "12056500",
+    "12092000",
+    "12095000",
+    "12115000",
+    "12141300",
+    "12186000",
+    "12414500",
+    "12488500",
+    "13337000",
+    "13340600",
+    "14137000"
+  ],
+  "family_reports": {
+    "conditional_C": {
+      "source": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/neural/selection/conditional_C/report.json",
+        "bytes": 20527,
+        "sha256": "cdf99b8b7d6794f57d15f4c81ce9f66e27e9267fd060c9a3cc3368d5d546ff74"
+      },
+      "state_rule": "fixed_frozen",
+      "feedback_recipe": "fallback"
+    },
+    "entity_film_huber": {
+      "source": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/neural/selection/entity_film_huber/report.json",
+        "bytes": 20790,
+        "sha256": "26bfc5e62fe626f1de4ceaf9d1d318a44c3518b7be30cfb2a28d451d1bc4457d"
+      },
+      "state_rule": "fixed_adapted",
+      "feedback_recipe": "lr0.0001_wd1"
+    },
+    "ref_cmal": {
+      "source": {
+        "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/neural/selection/ref_cmal/report.json",
+        "bytes": 20200,
+        "sha256": "6218df0708739326bcc05789b6b625deb6e3585ecf726f358bb71bab41eb16e6"
+      },
+      "state_rule": "fixed_equal",
+      "feedback_recipe": "fallback"
+    }
+  },
+  "pools": {
+    "F": [
+      "N_C_F",
+      "N_FiLM_F",
+      "N_CMAL_F"
+    ],
+    "S": [
+      "N_C",
+      "N_FiLM",
+      "N_CMAL"
+    ]
+  },
+  "equal_names": {
+    "F": "C_FiLM_CMAL_F",
+    "S": "C_FiLM_CMAL"
+  },
+  "references": [
+    "BR_C_full_F",
+    "BR_C_full_S",
+    "BR_C_bias_F",
+    "BR_C_bias_S",
+    "BR_C_isolated_matched_F",
+    "BR_C_isolated_matched_S",
+    "selected_strong_ordinary"
+  ],
+  "minimum_per_basin": 20,
+  "weight_rule": "global per lead; nonnegative; sum one; no intercept; separate F and S fits",
+  "fit_criterion": "fixed_history_scale_macro_mse_v1",
+  "early_predictions": "2008 held-out; base and feedback selection reuse this year; not nested OOF",
+  "later_metrics": {
+    "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/background/attempts/1794829253291823000-evaluate/metrics.json",
+    "bytes": 1100611,
+    "sha256": "c00a7a3e580d802cd7b5f6ca84f1e7fd5516b0658fd40a42a232520acaf08ba9"
+  },
+  "sources": [
+    {
+      "path": "runoff-response-code/research/same_pool_weighting_sensitivity_v1.py",
+      "bytes": 19197,
+      "sha256": "03c75bed18f22ec5b921ea6ea96eb99f7ee6dcf83d1c9659c40f188803cce1fa"
+    },
+    {
+      "path": "ijcnn-preparation-2026-11-18/docs/same-pool-weighting-protocol-v1.md",
+      "bytes": 3457,
+      "sha256": "558a7be178e488f6ac2de6c940c7236b5a8c64c4b92e4b8c399d5b2df77fa1aa"
+    },
+    {
+      "path": "runoff-response-code/research/constrained_fusion_v1.py",
+      "bytes": 11580,
+      "sha256": "dd3518a1b9e58adfd0a999c2570150bd2b9f15119279678ac4d810052f072462"
+    },
+    {
+      "path": "runoff-response-code/src/runoff_response/prepared_point_program.py",
+      "bytes": 10267,
+      "sha256": "21c920ee64ae67987cedfc379b71ebb81b84ab08204157b75f22e9ef67f35244"
+    },
+    {
+      "path": "runoff-response-code/src/runoff_response/zero_safe_basin_score.py",
+      "bytes": 5928,
+      "sha256": "73600a504753fd2ff2fbe72f3ca11e4dbeec6568cb12dbadc15d712b4320543b"
+    },
+    {
+      "path": "background-risk-confirmation-2026-11-12/results/confirmation-v1/programme/configuration/mixed.json",
+      "bytes": 104149,
+      "sha256": "c08af51be30eb0e7b2e785987ea8352e127244871ecfecd3b5963be81d9b181e"
+    }
+  ],
+  "maximum_seconds_per_action": 600,
+  "maximum_rss_gib": 1.5,
+  "numerical_threads": 2
+}

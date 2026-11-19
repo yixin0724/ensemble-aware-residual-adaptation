@@ -1,0 +1,54 @@
+Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting
+Copyright 2026 The Ensemble-Aware Residual Adaptation contributors.
+
+Project source code and original documentation are licensed under the
+Apache License, Version 2.0. See LICENSE and docs/licensing.md for scope.
+
+Reference implementations and attribution
+----------------------------------------
+
+Google Research TiDE
+Copyright 2026 The Google Research Authors.
+Reference implementation licensed under Apache-2.0.
+Source: google-research/google-research, commit
+0eebfd403ba438bfd14cb70b9b24a7745c997083, tide/models.py.
+The project uses PyTorch residual history blocks and an endpoint-specific
+TiDE adaptation in dense.py and tide_endpoint.py. Changes include the
+runoff input representation, separate permitted weather views, residual
+decoding, and endpoint readouts. The reference license is retained in
+third_party/licenses/Google-Research-Apache-2.0.txt.
+
+NeuralHydrology
+Copyright (c) 2021, NeuralHydrology.
+Copyright (c) 2020, neuralhydrology.
+Reference implementations licensed under BSD-3-Clause.
+Sources: neuralhydrology/neuralhydrology, commits
+9528d1d13eb82c9f038ee489d43784bc7aeb08cc and
+9626578d6013aa08864caf29d9520321cdcafc24.
+The corresponding reference areas are mixture-density parameterization
+and likelihood, LSTM initialization, and historical/forecast state handoff.
+The project applies its own input, endpoint, mean-parameterization, and
+numerical-handling choices. Both source-version notices are retained in
+third_party/licenses/NeuralHydrology-2021-BSD-3-Clause.txt and
+third_party/licenses/NeuralHydrology-2020-BSD-3-Clause.txt.
+
+FiLM
+The conditioning mechanism is attributed to Ethan Perez, Florian Strub,
+Harm de Vries, Vincent Dumoulin, and Aaron Courville, "FiLM: Visual
+Reasoning with a General Conditioning Layer," AAAI 2018.
+The project's entity_sharing.py implements known-basin embeddings and
+bounded feature modulation within the runoff model. The authors' visual
+reasoning code is a reference and is not bundled with this distribution.
+Its CC BY-NC 4.0 text is retained as a reference notice in
+third_party/licenses/FiLM-CC-BY-NC-4.0.txt. It is not the source-code
+license granted for this project's implementation. The comparison scope
+and evidence are described in third_party/source-assessment.md.
+
+Data and manuscripts
+--------------------
+
+Provider metadata and external datasets retain their separately stated
+terms; see DATA-ATTRIBUTION.md. Manuscript PDFs in paper/ are outside the
+software-license grant. Method citations do not imply endorsement by the
+referenced authors or institutions. Third-party dependency packages are
+installed separately and retain their own licenses.
