@@ -3,6 +3,8 @@
 Research code and reproduction materials for **Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting**.
 Read the [manuscript](paper/manuscript.pdf), [supplement](paper/supplement.pdf), or [method-to-code guide](docs/method-code.md).
 
+The accompanying manuscript draft was updated on **19 November 2026**. The reported experiments and results are unchanged by this writing revision.
+
 Repository: [github.com/yixin0724/ensemble-aware-residual-adaptation](https://github.com/yixin0724/ensemble-aware-residual-adaptation).
 
 The method adapts a residual model to the ensemble in which its predictions are used. Three component-supervised residual networks, three FiLM-Huber networks, and three CMAL networks form the prediction system. After initial training, the ensemble-risk stage updates only 1,188 residual output-layer parameters, while keeping the encoders and background networks fixed. The issued system then applies the selected member-level feedback rules using observations that have already arrived.

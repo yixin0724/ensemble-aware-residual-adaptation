@@ -1,6 +1,6 @@
 {
   "source_package_manifest_sha256": "a683500c2e8da0460cb417cd670c9df21b69105f604592baf44d4071ec2776b4",
-  "manuscript_revision": 24,
+  "manuscript_revision": 38,
   "review_package_revision": 7,
   "files": [
     {
@@ -1767,17 +1767,17 @@
     },
     {
       "path": "paper/manuscript.pdf",
-      "source_namespace": "review-package-v7",
-      "source_path": "paper/manuscript.pdf",
-      "bytes": 185236,
-      "sha256": "314929babf8ea255ede73b6f292c68a932872735a2500324869d9a84cd2b216e"
+      "source_namespace": "manuscript-build-v38",
+      "source_path": "output/pdf/ensemble-aware-residual-adaptation.pdf",
+      "bytes": 186192,
+      "sha256": "647742af1c7f07c401b1b3e6aafe40a590155bb6f7da2bc7ed12471ddf3d8901"
     },
     {
       "path": "paper/supplement.pdf",
-      "source_namespace": "review-package-v7",
-      "source_path": "paper/supplement.pdf",
-      "bytes": 197677,
-      "sha256": "42505cd2f9c27d4870fc59d8f2d09488b33e4778f51e4fd8a201205db1461792"
+      "source_namespace": "manuscript-build-v38",
+      "source_path": "output/pdf/ensemble-aware-residual-adaptation-supplement.pdf",
+      "bytes": 197606,
+      "sha256": "a8211af8d6bada4289480bc53f1d213cbca2ec31408da8eaf0665536bd99f927"
     },
     {
       "path": "experiments/recipe/file-manifest.json",

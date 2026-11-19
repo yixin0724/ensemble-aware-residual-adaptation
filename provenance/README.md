@@ -6,6 +6,8 @@ In each runtime record, `path` locates the file in this repository and `runtime_
 
 [reference-sources.json](reference-sources.json) maps retained code, data recipes, reports, tests, and PDFs to the reviewed inputs from which they were copied. The original review-package manifest hash is preserved. This file describes copied source material; newly written repository helpers and documentation are covered by [repository-manifest.json](../repository-manifest.json).
 
+The manuscript entries identify their later document build separately. Other copied scientific materials retain their original review-package source, so a manuscript update does not imply that the experiments were rerun.
+
 Saved scientific reports retain original relative research identifiers. They are provenance records, not assumptions that an unpublished local workspace is available on a reader's machine. The run initializer uses explicit local data and new output paths.
 
 The two extra research sources support the same-pool sensitivity and its recorded dependency. They do not add stages to the primary 245-stage programme.

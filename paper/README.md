@@ -5,6 +5,8 @@
 
 Title: **Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting**.
 
+Draft updated **19 November 2026**. The manuscript states the method, controlled predictive benefit, and flow-dependent gains with adaptation cost as its three contributions. Metric definitions and units are explicit; the underlying experimental results are unchanged.
+
 The manuscript is in preparation and has not been submitted or accepted. Final author and publication details will be added to [CITATION.md](../CITATION.md).
 
 The [repository manifest](../repository-manifest.json) identifies the two PDFs included here.

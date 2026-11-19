@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6621,
-      "sha256": "3f48bfb07074bca8baa7e05c4d56393923f2196675cb742b9c85a04575bb3e8a"
+      "bytes": 6770,
+      "sha256": "055efe57026ed18fb9ed4163544466a8e8e65cf1daad89ba74dc4e3856dec25a"
     },
     {
       "path": "docs/README.md",
@@ -324,28 +324,28 @@
     },
     {
       "path": "paper/README.md",
-      "bytes": 630,
-      "sha256": "4c09edaebbbd1e76f62b88ffb7e576f82b00706f92a0e382b610b515904406db"
+      "bytes": 900,
+      "sha256": "ebd67dc7c51a9c4f41c66cb70075d4127d651f8b429c82a551ecbd4108481aa2"
     },
     {
       "path": "paper/manuscript.pdf",
-      "bytes": 185236,
-      "sha256": "314929babf8ea255ede73b6f292c68a932872735a2500324869d9a84cd2b216e"
+      "bytes": 186192,
+      "sha256": "647742af1c7f07c401b1b3e6aafe40a590155bb6f7da2bc7ed12471ddf3d8901"
     },
     {
       "path": "paper/supplement.pdf",
-      "bytes": 197677,
-      "sha256": "42505cd2f9c27d4870fc59d8f2d09488b33e4778f51e4fd8a201205db1461792"
+      "bytes": 197606,
+      "sha256": "a8211af8d6bada4289480bc53f1d213cbca2ec31408da8eaf0665536bd99f927"
     },
     {
       "path": "provenance/README.md",
-      "bytes": 2508,
-      "sha256": "42d7e4d585c672a7ad1145e8d0ed8931cb74508d8c861463e6ec32d56889d207"
+      "bytes": 2730,
+      "sha256": "997dea1cf231eb86c546c59c2f773588d888e6319f4a405f71a0688100da71aa"
     },
     {
       "path": "provenance/reference-sources.json",
-      "bytes": 85146,
-      "sha256": "7104bd011b6102094d5c8f70f41a7bce27e62413249ac62bc822037e7dfd1268"
+      "bytes": 85221,
+      "sha256": "a9eb5705a7f8dafe1b462e190b1df73fd0189fe314ea20961cb2cabecbccd1eb"
     },
     {
       "path": "provenance/runtime-sources.json",
@@ -1617,10 +1617,10 @@
   "raw_time_series_included": false,
   "scientific_results_changed": false,
   "project_license_selected": true,
-  "public_release": false,
+  "public_release": true,
   "source_review_package_revision": 7,
-  "manuscript_revision": 24,
-  "bytes": 4404375,
+  "manuscript_revision": 38,
+  "bytes": 4405976,
   "unchanged_original_runtime_python_files": 237,
   "portability_modified_runtime_python_files": 1,
   "source_license": "Apache-2.0",
