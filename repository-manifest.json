@@ -1,6 +1,6 @@
 {
   "format": "ensemble_aware_runoff_repository_v1",
-  "prepared_utc": "2026-11-19T04:34:46.513076+00:00",
+  "prepared_utc": "2026-11-19T09:20:03.809465+00:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6770,
-      "sha256": "055efe57026ed18fb9ed4163544466a8e8e65cf1daad89ba74dc4e3856dec25a"
+      "bytes": 6876,
+      "sha256": "cbd38bd6e185aa05eda505717238c18da15ba62b6cefe57b58a7201aade7a990"
     },
     {
       "path": "docs/README.md",
@@ -324,18 +324,18 @@
     },
     {
       "path": "paper/README.md",
-      "bytes": 900,
-      "sha256": "ebd67dc7c51a9c4f41c66cb70075d4127d651f8b429c82a551ecbd4108481aa2"
+      "bytes": 1084,
+      "sha256": "5b478de87658f6ba5c24f82da2c8c6625d4796670f919ed353a533641b29003e"
     },
     {
       "path": "paper/manuscript.pdf",
-      "bytes": 186192,
-      "sha256": "647742af1c7f07c401b1b3e6aafe40a590155bb6f7da2bc7ed12471ddf3d8901"
+      "bytes": 186547,
+      "sha256": "76ddd586715e11afa18a15e5e64775dca4768a78d50a328f68ee7a243243989a"
     },
     {
       "path": "paper/supplement.pdf",
       "bytes": 197606,
-      "sha256": "a8211af8d6bada4289480bc53f1d213cbca2ec31408da8eaf0665536bd99f927"
+      "sha256": "8c89b69d3146178efcfe503ab8dbfa3473d5b1949c35c19b30a410e7014515eb"
     },
     {
       "path": "provenance/README.md",
@@ -345,7 +345,7 @@
     {
       "path": "provenance/reference-sources.json",
       "bytes": 85221,
-      "sha256": "a9eb5705a7f8dafe1b462e190b1df73fd0189fe314ea20961cb2cabecbccd1eb"
+      "sha256": "565f8b4b426129e68ba6b788797a2acd22999c388cb47daf8c424d41157b3325"
     },
     {
       "path": "provenance/runtime-sources.json",
@@ -1619,8 +1619,8 @@
   "project_license_selected": true,
   "public_release": true,
   "source_review_package_revision": 7,
-  "manuscript_revision": 38,
-  "bytes": 4405976,
+  "manuscript_revision": 43,
+  "bytes": 4406621,
   "unchanged_original_runtime_python_files": 237,
   "portability_modified_runtime_python_files": 1,
   "source_license": "Apache-2.0",

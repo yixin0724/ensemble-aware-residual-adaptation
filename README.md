@@ -3,7 +3,7 @@
 Research code and reproduction materials for **Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting**.
 Read the [manuscript](paper/manuscript.pdf), [supplement](paper/supplement.pdf), or [method-to-code guide](docs/method-code.md).
 
-The accompanying manuscript draft was updated on **19 November 2026**. The reported experiments and results are unchanged by this writing revision.
+The accompanying manuscript draft was updated on **19 November 2026**. This revision clarifies the ensemble-adaptation problem and historical evaluation periods, and adds two recent streamflow studies. The reported experiments and results are unchanged.
 
 Repository: [github.com/yixin0724/ensemble-aware-residual-adaptation](https://github.com/yixin0724/ensemble-aware-residual-adaptation).
 
