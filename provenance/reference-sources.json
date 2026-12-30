@@ -1,6 +1,6 @@
 {
   "source_package_manifest_sha256": "a683500c2e8da0460cb417cd670c9df21b69105f604592baf44d4071ec2776b4",
-  "manuscript_revision": 43,
+  "manuscript_revision": 49,
   "review_package_revision": 7,
   "files": [
     {
@@ -1767,17 +1767,17 @@
     },
     {
       "path": "paper/manuscript.pdf",
-      "source_namespace": "manuscript-build-v43",
-      "source_path": "output/pdf/ensemble-aware-residual-adaptation.pdf",
-      "bytes": 186547,
-      "sha256": "76ddd586715e11afa18a15e5e64775dca4768a78d50a328f68ee7a243243989a"
+      "source_namespace": "manuscript-v49",
+      "source_path": "delivery/ijcnn2027-v49-main.pdf",
+      "bytes": 273820,
+      "sha256": "c0f51c8fb557da3b8c509f05b8f112300fd7bd21bd42290f9f7e2f57bd62c48f"
     },
     {
       "path": "paper/supplement.pdf",
-      "source_namespace": "manuscript-build-v43",
-      "source_path": "output/pdf/ensemble-aware-residual-adaptation-supplement.pdf",
-      "bytes": 197606,
-      "sha256": "8c89b69d3146178efcfe503ab8dbfa3473d5b1949c35c19b30a410e7014515eb"
+      "source_namespace": "manuscript-v49",
+      "source_path": "delivery/ijcnn2027-v49-supplement.pdf",
+      "bytes": 259097,
+      "sha256": "9ff8b8bd9158682672b7ad9208d0d56ea71b02a1fea5515bfd59f63e38661e77"
     },
     {
       "path": "experiments/recipe/file-manifest.json",
@@ -1996,5 +1996,11 @@
       "bytes": 11891,
       "sha256": "9cfea1832e80940aa28cf736919d2867c93b807320fdc070f23347b8b0a4a39a"
     }
-  ]
+  ],
+  "v49_partner_materials": {
+    "aggregate_audit": "audit/",
+    "analysis_sources": "experiments/partner_exchange/",
+    "numerical_results_changed": false,
+    "end_to_end_partner_replay_verified": false
+  }
 }

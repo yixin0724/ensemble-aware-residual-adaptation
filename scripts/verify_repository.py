@@ -32,6 +32,10 @@ LOCAL_PATH = re.compile(
 )
 # Poppler inserts whitespace around this covariance ratio in supplement Eq. S4.
 PDF_COVARIANCE_RATIO = re.compile(r"\bSxy\s*/\s*Sxx\b")
+# Poppler can split a normalized scale and its superscript into a path-like
+# token.  Limit
+# this normalization to PDF-extracted text; source paths retain strict scans.
+PDF_MATH_FRAGMENTS = re.compile(r"(?<![\w.])/s(?:2|i)?(?=\s|$)")
 
 
 def text_paths(text):
@@ -109,6 +113,8 @@ def check_portability(files, *, check_pdf=False):
                     require(result.stdout.strip() == "0 embedded files", "Inspect PDF attachments before distribution")
                 content = (PDF_COVARIANCE_RATIO.sub("covariance ratio", result.stdout)
                            if kind == "text" else result.stdout)
+                if kind == "text":
+                    content = PDF_MATH_FRAGMENTS.sub("(math)", content)
                 findings.extend(scan_text(name + ":" + kind, content))
             pdf_count += 1
         else:
@@ -191,13 +197,21 @@ def main(*, check_pdf=False):
         "src/runoff_response/tide_endpoint.py"}, "Unexpected runtime modification set")
     require(all(row.get("source_sha256") and row.get("source_bytes") for row in modified),
             "Missing original identity for a modified runtime source")
-    current_sources = {p.relative_to(ROOT).as_posix() for folder in ("src", "experiments/drivers")
+    current_sources = {p.relative_to(ROOT).as_posix() for folder in ("src", "experiments/drivers", "experiments/partner_exchange")
                        for p in (ROOT / folder).rglob("*.py")} | {"scripts/rebuild_historical.py"}
     require(current_sources - {r["path"] for r in frozen} == {
         "experiments/drivers/same_pool_weighting_sensitivity_v1.py",
         "experiments/drivers/constrained_fusion_v1.py",
+        *["experiments/partner_exchange/" + name for name in (
+            "archive.py", "conditional_gain_archive.py", "refit.py", "decode.py",
+            "shared.py", "self_control.py", "order_check.py", "cross.py",
+            "compare.py", "controls.py", "gate.py", "contrasts.py",
+            "exchange_bound.py", "audit_data.py", "tables.py", "check_inputs.py",
+        )],
     }, "Unexpected scientific Python source set")
-    require(len(current_sources) == manifest["python_files"] == 242, "Changed scientific source count")
+    for path in current_sources:
+        ast.parse((ROOT / path).read_text(), filename=path)
+    require(len(current_sources) == manifest["python_files"] == 258, "Changed scientific source count")
     reference = read("provenance/reference-sources.json")
     for row in reference["files"]:
         require(digest(local(row["path"])) == row["sha256"], "Changed copied reference input")
@@ -263,12 +277,18 @@ def main(*, check_pdf=False):
     require(replay["status"] == "completed" and replay["scope"] == "full"
             and replay["compared_through_stage"] == 245 and replay["numerical_tolerance"] == 0,
             "Replay summary changed")
+    audit = subprocess.run([sys.executable, "-I", "-B", str(ROOT / "audit/reproduce.py")],
+                           capture_output=True, text=True, timeout=60)
+    require(audit.returncode == 0, "Partner-exchange aggregate audit failed: " + audit.stderr)
+    require("D+1" in audit.stdout and "D+7" in audit.stdout,
+            "Partner-exchange aggregate audit is incomplete")
 
     links = check_links(manifest["files"])
     portability = check_portability(manifest["files"] + [{"path": "repository-manifest.json"}],
                                     check_pdf=check_pdf)
     print(json.dumps(dict(status="verified", files=len(declared) + 1,
         frozen_runtime_sources=240, additional_analysis_sources=2,
+        partner_analysis_sources=16, aggregate_exchange_audit="passed",
         unchanged_original_runtime_sources=240-len(modified), portability_modified_sources=1,
         license_notice_modified_sources=2,
         reference_systems=58, primary_comparisons=4, checked_local_links=links,

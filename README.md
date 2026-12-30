@@ -1,27 +1,39 @@
-# Ensemble-aware residual adaptation for daily streamflow forecasting
+# Partner dependence in neural streamflow ensembles
 
-Research code and reproduction materials for **Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting**.
-Read the [manuscript](paper/manuscript.pdf), [supplement](paper/supplement.pdf), or [method-to-code guide](docs/method-code.md).
+Research code and reproduction materials for **Diagnosing Partner Dependence in Neural Residual Corrections for Streamflow Ensembles**.
+Read the [manuscript](paper/manuscript.pdf), [supplement](paper/supplement.pdf), [partner-exchange guide](docs/partner-exchange.md), or [method-to-code guide](docs/method-code.md).
 
-The accompanying manuscript draft was updated on **19 November 2026**. This revision clarifies the ensemble-adaptation problem and historical evaluation periods, and adds two recent streamflow studies. The reported experiments and results are unchanged.
+The manuscript snapshot was updated on **30 December 2026**. It separates the
+complete-system forecast result from the incremental readout result and adds
+the self-copy, partner-exchange and shared-adaptation analyses. The earlier
+245-stage system experiment is unchanged; the partner analysis is exploratory
+on the same evaluation panel.
 
 Repository: [github.com/yixin0724/ensemble-aware-residual-adaptation](https://github.com/yixin0724/ensemble-aware-residual-adaptation).
 
 The method adapts a residual model to the ensemble in which its predictions are used. Three component-supervised residual networks, three FiLM-Huber networks, and three CMAL networks form the prediction system. After initial training, the ensemble-risk stage updates only 1,188 residual output-layer parameters, while keeping the encoders and background networks fixed. The issued system then applies the selected member-level feedback rules using observations that have already arrived.
 
-The study predicts daily streamflow at D+1 and D+7 for 60 CAMELS-US basins. It uses 128 days of history ending at D−2 and the retrospectively corrected CHIRPS-GEFS mean product from Caravan MultiMet v1.1. The results describe forecasting conditional on this archive; historical operational delivery was not reconstructed.
+The study predicts daily streamflow at D+1 and D+7 for 60 CAMELS-US basins. It uses 128 days of history ending at D−2 and the retrospectively corrected CHIRPS-GEFS mean product from Caravan MultiMet v1.1. The results describe forecasting conditional on this archive; historical operational delivery was not reconstructed. The partner exchange uses six neural families and 15 pairs; its 225 cells share data and models and are not independent replications.
 
 ## Reported results
 
-Positive percentages indicate lower basin-macro NMSE for the complete proposed system.
+The first table reports macro MSE for the complete system relative to the
+frozen historical anchor. It includes weather inputs, learning, combination
+and feedback; it is not the isolated contribution of residual adaptation.
 
-| Reference | D+1 reduction | D+7 reduction |
+| Metric and reference | D+1 | D+7 |
 | --- | ---: | ---: |
-| Historical baseline B | 35.91% | 15.12% |
-| Selected strong conventional system | 3.21% | 0.76% |
-| Matched isolated adaptation | 1.98% | 0.72% |
+| Complete-system MSE vs frozen historical anchor | 41.75% lower | 15.41% lower |
+| Complete-system NMSE vs selected conventional system | 3.21% lower | 0.76% lower |
+| Complete-system MSE vs selected conventional system | 6.10% lower | 1.93% lower |
+| Complete-system MAE vs selected conventional system | 0.14% higher | 1.89% higher |
+| Readout NMSE vs individual adaptation, same update budget | 1.98% lower | 0.72% lower |
 
-The first comparison measures the complete system, including weather information, model learning, combination, and feedback. The other comparisons assess additional gains over strong or matched alternatives. All four multiplicity-adjusted primary intervals include zero. Full-period MAE is slightly higher than the selected conventional system, while high-flow MAE is lower. See [results and uncertainty](docs/results.md) for the intervals, metric tradeoffs, and ordinary Z control.
+All four multiplicity-adjusted primary NMSE intervals include zero. High-flow
+NMSE improves, while ordinary-date NMSE and MAE worsen. The affine control is
+competitive; exact partner matching explains only a small part of the
+separate-fit gain. See [results and uncertainty](docs/results.md) for the
+full trade-offs, or run the [forecast-free exchange audit](audit/README.md).
 
 ## Inspect the results without installing numerical libraries
 
@@ -78,6 +90,8 @@ A prior complete same-machine replay took **14.4510 hours** and matched the orig
 | [experiments/](experiments/README.md) | Fixed experiment drivers, data recipe, calendars, and scientific settings |
 | [scripts/](scripts/README.md) | Verification, data preparation, planning, and saved-result commands |
 | [results/](results/README.md) | Original saved scores, sensitivity records, and replay summary |
+| [experiments/partner_exchange/](experiments/partner_exchange/README.md) | Fixed partner-dependence analysis and input preflight |
+| [audit/](audit/README.md) | Standard-library exchange-matrix recomputation |
 | [tests/](tests/README.md) | Artificial-data correctness checks |
 | [docs/](docs/README.md) | Installation, data, reproduction, methods, and result interpretation |
 | [paper/](paper/README.md) | Accompanying manuscript and supplement |

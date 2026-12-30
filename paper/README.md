@@ -1,11 +1,15 @@
 # Accompanying manuscript
 
 - [Main manuscript](manuscript.pdf): 9 pages.
-- [Supplement](supplement.pdf): 7 pages.
+- [Supplement](supplement.pdf): 10 pages.
 
-Title: **Ensemble-Aware Residual Adaptation for Daily Streamflow Forecasting**.
+Title: **Diagnosing Partner Dependence in Neural Residual Corrections for Streamflow Ensembles**.
 
-Draft updated **19 November 2026**. The manuscript states the method, controlled predictive benefit, and flow-dependent gains with adaptation cost as its three contributions. A short example explains the ensemble-adaptation problem; related work includes recent forecast-input modeling and adaptation studies. The experimental section identifies historical training and evaluation periods. Metric definitions, units, and reported results are unchanged.
+Draft updated **30 December 2026**. The manuscript separates end-to-end system
+performance from matched-budget residual adaptation. The diagnostic uses
+self-copy, 15-by-15 partner exchange and shared-risk fitting to distinguish
+general correction gains from exact partner matching. Metric trade-offs,
+exploratory status and limitations are stated explicitly.
 
 The manuscript is in preparation and has not been submitted or accepted. Final author and publication details will be added to [CITATION.md](../CITATION.md).
 

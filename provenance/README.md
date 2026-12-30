@@ -17,3 +17,10 @@ Run `python -I -B scripts/verify_repository.py` to verify identities, saved-resu
 [Validation scope](validation.json) records the checked dependency set, installed-source count, artificial tests, and relocated plan. It does not assert a new full training replay or a fresh live data download.
 
 Files that differ from their copied source are marked with a transformation. For those records, `source_bytes` and `source_sha256` identify the original file; `bytes` and `sha256` identify this repository version.
+
+The later `experiments/partner_exchange/` sources add explicit full-run and
+locked-input roots, separate outputs and an import-safe table entry point.
+The original scientific settings are unchanged. Their binding and import
+checks do not constitute a complete diagnostic replay. `audit/` contains the
+forecast-free aggregate exchange recomputation, and `paper/` contains the v49
+manuscript snapshot.

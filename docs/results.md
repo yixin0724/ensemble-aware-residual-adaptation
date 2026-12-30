@@ -49,3 +49,17 @@ python -I -B scripts/summarize_results.py --format json
 ~~~
 
 The commands recompute percentages from saved aggregate scores, without training or a new bootstrap. The [completed same-machine replay](../results/reproduction-summary.json) separately checked the original numerical artifacts at zero tolerance.
+
+## Partner-dependence diagnostic
+
+The v49 manuscript adds self-copy, all-pairs exchange and shared-fit controls.
+The complete-system MSE reductions above are not attributed to this diagnostic.
+The readout comparison uses a fixed remaining system and matched update budget.
+High-flow NMSE improves, whereas ordinary-date NMSE and MAE worsen; full-period
+MAE is higher than the selected conventional system at both leads.
+
+Run `python -I -B audit/reproduce.py` to verify the saved aggregate exchange
+contrasts with the standard library. See [partner exchange](partner-exchange.md)
+for its scope and the full-run analysis requirements. The exchange is
+exploratory on the same 60-basin panel and does not supply independent
+external validation.

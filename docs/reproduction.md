@@ -77,3 +77,8 @@ python -I -B scripts/summarize_results.py --format json
 ~~~
 
 This command reads the saved results without running the experiment. The [same-pool weighting sensitivity](same-pool.md) is a separate post-study analysis beyond the 245-stage primary programme.
+
+For the later self-copy, shared-fit and 15-by-15 partner-exchange analysis, see
+[partner exchange](partner-exchange.md). Its immediate aggregate audit uses only
+the Python standard library; a full diagnostic replay additionally needs the
+completed-run predictions and locked control inputs.
